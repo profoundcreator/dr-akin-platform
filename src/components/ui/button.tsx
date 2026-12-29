@@ -1,5 +1,6 @@
 import { cva, type VariantProps } from "class-variance-authority";
 import { ArrowUpRight } from "lucide-react";
+import { externalLinkProps } from "@/lib/navigation/external-link";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
@@ -113,8 +114,9 @@ export function Button({
   );
 
   if (href) {
+    const anchorProps = externalLinkProps(href, { target, rel });
     return (
-      <a href={href} className={classes} target={target} rel={rel}>
+      <a href={href} className={classes} {...anchorProps}>
         {content}
       </a>
     );

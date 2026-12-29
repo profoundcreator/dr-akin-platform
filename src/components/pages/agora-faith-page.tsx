@@ -7,9 +7,15 @@ import { Heading } from "@/components/ui/heading";
 import { OptimizedImage } from "@/components/ui/optimized-image";
 import { Reveal, RevealItem } from "@/components/ui/reveal";
 import {
+  AGORA_CAPSTONE_HEADLINE,
+  AGORA_CAPSTONE_INTRO,
+  AGORA_CAPSTONE_SECTORS,
   AGORA_CORE_EXPRESSIONS,
   AGORA_EXTERNAL_SITE,
   AGORA_HEADLINE,
+  AGORA_IMPACT_EYEBROW,
+  AGORA_IMPACT_INTRO,
+  AGORA_IMPACT_METRICS,
   AGORA_METRICS_DISCLAIMER,
   AGORA_EXECUTIVE_REVIEW_CONTACT_PATH,
   AGORA_PARTNER_CONTACT_PATH,
@@ -18,7 +24,6 @@ import {
   AGORA_PARTNER_WHATSAPP_URL,
   AGORA_STEWARD_PORTRAIT,
   AGORA_TAGLINE,
-  AGORA_YEAR_ONE_METRICS,
   AGORA_YEAR_ONE_THEME,
 } from "@/data/faith-agora";
 import { PUBLIC_NAME } from "@/data/person-identity";
@@ -103,7 +108,11 @@ export function AgoraFaithPage({ variant = "platform" }: { variant?: AgoraFaithV
         </section>
 
         <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-neutral-inverse)] px-6 py-16 text-[var(--ploy-text-inverse)] md:px-10 md:py-24 lg:px-14 xl:px-20">
-          <YearOneBand />
+          <ImpactAtAGlanceBand />
+        </section>
+
+        <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
+          <CapstoneImpactSection />
         </section>
 
         <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
@@ -230,24 +239,21 @@ export function AgoraFaithPage({ variant = "platform" }: { variant?: AgoraFaithV
   );
 }
 
-function YearOneBand() {
+function ImpactAtAGlanceBand() {
   return (
     <div className="mx-auto max-w-[var(--ploy-canvas-main)]">
-      <Reveal className="mb-12 max-w-2xl space-y-3">
+      <Reveal className="mb-12 max-w-3xl space-y-3">
         <p className="font-mono text-[0.7rem] uppercase tracking-[0.16em] text-[var(--ploy-text-inverse)]/60">
-          Year 1 milestones
+          {AGORA_IMPACT_EYEBROW}
         </p>
         <Heading as="h2" size="section" tone="inverse" className="ploy-text-balance">
           {AGORA_YEAR_ONE_THEME}
         </Heading>
-        <p className="leading-relaxed text-[var(--ploy-text-inverse)]/75">
-          AGORA&apos;s first year proved that when leaders are formed together and equipped to build,
-          their work can move from personal conviction into institutions and communities.
-        </p>
+        <p className="leading-relaxed text-[var(--ploy-text-inverse)]/75">{AGORA_IMPACT_INTRO}</p>
       </Reveal>
 
       <Reveal stagger className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-        {AGORA_YEAR_ONE_METRICS.map((metric) => (
+        {AGORA_IMPACT_METRICS.map((metric) => (
           <RevealItem
             key={metric.label}
             className="border-t border-[var(--ploy-text-inverse)]/25 pt-6"
@@ -265,6 +271,48 @@ function YearOneBand() {
         <p className="mt-12 max-w-3xl text-xs leading-relaxed text-[var(--ploy-text-inverse)]/50">
           {AGORA_METRICS_DISCLAIMER}
         </p>
+      </Reveal>
+    </div>
+  );
+}
+
+function CapstoneImpactSection() {
+  const fellowshipHref = AGORA_CORE_EXPRESSIONS.find((item) => item.title === "AGORA Fellowship")!.href;
+
+  return (
+    <div className="mx-auto max-w-[var(--ploy-canvas-main)]">
+      <Reveal className="mb-12 max-w-3xl space-y-4">
+        <p className="ploy-eyebrow">Capstone impact</p>
+        <Heading as="h2" size="section" className="ploy-text-balance">
+          {AGORA_CAPSTONE_HEADLINE}
+        </Heading>
+        <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)]">{AGORA_CAPSTONE_INTRO}</p>
+      </Reveal>
+
+      <Reveal stagger className="grid gap-6 md:grid-cols-2">
+        {AGORA_CAPSTONE_SECTORS.map((sector) => (
+          <RevealItem
+            key={sector.field}
+            className="border border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)] p-6 md:p-8"
+          >
+            <p className="text-sm font-semibold text-[var(--ploy-text-primary)]">{sector.field}</p>
+            <p className="mt-3 text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
+              {sector.direction}
+            </p>
+          </RevealItem>
+        ))}
+      </Reveal>
+
+      <Reveal delay={0.08} className="mt-10">
+        <a
+          href={fellowshipHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
+        >
+          Explore the Fellowship on theagoraproject.org
+          <ArrowUpRight className="size-4" aria-hidden />
+        </a>
       </Reveal>
     </div>
   );

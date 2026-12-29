@@ -25,6 +25,7 @@ import { useAdminAuth } from "@/context/admin-auth-provider";
 import { canAccessAuditLog, canAccessTeamAdmin, canManageResources, formatAdminRole } from "@/lib/auth/permissions";
 import type { AdminProfile } from "@/lib/supabase/database.types";
 import { isSupabaseConfigured } from "@/lib/supabase/client";
+import { useExternalWebLinksInNewTab } from "@/lib/navigation/use-external-web-links";
 import { cn } from "@/lib/utils";
 import type { ReactNode } from "react";
 
@@ -100,6 +101,8 @@ interface AdminLayoutShellProps {
 }
 
 export function AdminLayoutShell({ children, title, subtitle }: AdminLayoutShellProps) {
+  useExternalWebLinksInNewTab();
+
   const { profile, signOut, configured } = useAdminAuth();
   const isDemoMode = !isSupabaseConfigured;
   const [mobileNavOpen, setMobileNavOpen] = useState(false);

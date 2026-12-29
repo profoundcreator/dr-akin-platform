@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Heading } from "@/components/ui/heading";
 import { Reveal } from "@/components/ui/reveal";
 import type { PageContent } from "@/data/site-content";
+import { externalLinkProps } from "@/lib/navigation/external-link";
 
 interface PlatformPageProps {
   content: PageContent;
@@ -49,7 +50,11 @@ export function PlatformPage({ content, heroImage, heroImageAlt }: PlatformPageP
                   </Button>
                 )}
                 {content.secondaryCta && (
-                  <a href={content.secondaryCta.href} className="ploy-text-link-underline">
+                  <a
+                    href={content.secondaryCta.href}
+                    className="ploy-text-link-underline"
+                    {...externalLinkProps(content.secondaryCta.href)}
+                  >
                     {content.secondaryCta.label}
                   </a>
                 )}
@@ -116,6 +121,7 @@ export function PlatformPage({ content, heroImage, heroImageAlt }: PlatformPageP
                     key={link.href}
                     href={link.href}
                     className="group flex items-center justify-between border border-[var(--ploy-border-primary)] p-6 transition-colors hover:bg-[var(--ploy-background-secondary)]"
+                    {...externalLinkProps(link.href)}
                   >
                     <span className="font-medium">{link.label}</span>
                     <ArrowUpRight className="size-4 text-[var(--ploy-text-secondary)] transition-colors group-hover:text-[var(--ploy-accent-primary)]" />
