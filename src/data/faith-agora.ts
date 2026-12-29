@@ -1,4 +1,4 @@
-/** Public copy for /faith/agora — sourced from docs/source AGORA Year 1 brief + site positioning. */
+/** Public copy for /faith/agora (sourced from docs/source AGORA Year 1 brief + site positioning). */
 
 export const AGORA_EXTERNAL_SITE = "https://theagoraproject.org/";
 export const AGORA_PARTNER_EMAIL = "info@theagoraproject.org";
@@ -11,7 +11,7 @@ export const AGORA_HEADLINE = "The Convergence of Marketplace Leaders";
 
 export const AGORA_YEAR_ONE_THEME = "From The Agenda to The Alignment";
 
-/** Headline metrics — use labels/disclaimers from Section 14.1 of the impact brief. */
+/** Headline metrics; use labels/disclaimers from Section 14.1 of the impact brief. */
 export const AGORA_YEAR_ONE_METRICS = [
   { value: "15", label: "Fellows selected", sub: "Cohort I" },
   { value: "12", label: "Fellows graduated", sub: "80% completion" },
@@ -22,7 +22,7 @@ export const AGORA_YEAR_ONE_METRICS = [
 ] as const;
 
 export const AGORA_METRICS_DISCLAIMER =
-  "Year 1 (September 2025–September 2026). Attendance and beneficiary figures are programme-reported or cumulative estimates — not unique individuals or independently audited totals.";
+  "Year 1 (September 2025 to September 2026). Attendance and beneficiary figures are programme-reported or cumulative estimates; they are not unique individuals or independently audited totals.";
 
 export const AGORA_CORE_EXPRESSIONS = [
   {

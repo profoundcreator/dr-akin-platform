@@ -23,14 +23,14 @@ export const ECOSYSTEM_PILLARS: readonly EcosystemPillar[] = [
     id: "faith",
     name: "Faith",
     summary:
-      "Kingdom-centred marketplace leadership—stewarded by Dr. Akin Akinpelu through AGORA, powered by Eden Centre.",
+      "Kingdom-centred marketplace leadership, stewarded by Dr. Akin Akinpelu through AGORA and powered by Eden Centre.",
     platforms: [
       {
         id: "agora",
         name: "AGORA",
         href: "/faith/agora",
         summary:
-          "The convergence of marketplace leaders—summit, fellowship, and capital for systems impact across Africa.",
+          "The convergence of marketplace leaders: summit, fellowship, and capital for systems impact across Africa.",
         externalWebsite: "https://theagoraproject.org/",
       },
       {
@@ -38,7 +38,7 @@ export const ECOSYSTEM_PILLARS: readonly EcosystemPillar[] = [
         name: "Eden Centre",
         href: "/faith/edencentre",
         summary:
-          "The Cosmopolitan Eden Centre—a spiritual home discovering, developing, and deploying kingdom ambassadors.",
+          "The Cosmopolitan Eden Centre: a spiritual home discovering, developing, and deploying kingdom ambassadors.",
       },
     ],
   },
@@ -82,7 +82,7 @@ export const ECOSYSTEM_PILLARS: readonly EcosystemPillar[] = [
         name: "PERFORMX",
         href: "/work/performx",
         summary:
-          "PerformX Nexus — a catalytic ecosystem where leaders, institutions and sectors converge to perform at a higher level.",
+          "PerformX Nexus: a catalytic ecosystem where leaders, institutions and sectors converge to perform at a higher level.",
       },
     ],
   },

@@ -31,13 +31,17 @@ export function AgoraFaithPage() {
                 {AGORA_HEADLINE}
               </Heading>
               <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)] md:text-xl">
-                {PUBLIC_NAME} founded and stewards <strong className="font-medium text-[var(--ploy-text-primary)]">AGORA</strong>{" "}
-                as a kingdom-centred movement—powered by{" "}
-                <a href="/faith/edencentre" className="ploy-text-link-underline">
+                {PUBLIC_NAME} founded and stewards{" "}
+                <strong className="font-medium text-[var(--ploy-text-primary)]">AGORA</strong> as a
+                kingdom-centred movement powered by{" "}
+                <a
+                  href="/faith/edencentre"
+                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
+                >
                   Eden Centre
                 </a>
-                —to awaken, equip, and deploy marketplace leaders whose influence reaches institutions
-                and systems across Africa.
+                . The work exists to awaken, equip, and deploy marketplace leaders whose influence
+                reaches institutions and systems across Africa.
               </p>
               <p className="text-base leading-relaxed text-[var(--ploy-text-secondary)]">
                 {AGORA_TAGLINE}
@@ -89,7 +93,7 @@ export function AgoraFaithPage() {
               AGORA gathers Christian marketplace leaders who carry the Gospel into business,
               government, education, media, and every sphere where societies are shaped. Under Dr.
               Akinpelu&apos;s stewardship, the work is deliberately institutional: formation,
-              credible leadership, and measurable impact—not inspiration alone.
+              credible leadership, and measurable impact, not inspiration alone.
             </p>
           </Reveal>
         </div>
@@ -101,7 +105,7 @@ export function AgoraFaithPage() {
             <p className="ploy-kicker">How it works</p>
             <Heading as="h2" size="section">Three expressions</Heading>
             <p className="text-[var(--ploy-text-secondary)]">
-              Convene · Form · Fund — each expression serves a distinct role in the kingdom ecosystem
+              Convene · Form · Fund. Each expression serves a distinct role in the kingdom ecosystem
               AGORA is building across Africa.
             </p>
           </Reveal>
