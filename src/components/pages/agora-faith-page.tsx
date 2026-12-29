@@ -16,7 +16,6 @@ import {
   AGORA_IMPACT_EYEBROW,
   AGORA_IMPACT_INTRO,
   AGORA_IMPACT_METRICS,
-  AGORA_METRICS_DISCLAIMER,
   AGORA_EXECUTIVE_REVIEW_CONTACT_PATH,
   AGORA_PARTNER_CONTACT_PATH,
   AGORA_PARTNER_PHONE_DISPLAY,
@@ -262,15 +261,8 @@ function ImpactAtAGlanceBand() {
               {metric.value}
             </p>
             <p className="mt-2 text-sm font-medium text-[var(--ploy-text-inverse)]">{metric.label}</p>
-            <p className="mt-1 text-xs text-[var(--ploy-text-inverse)]/55">{metric.sub}</p>
           </RevealItem>
         ))}
-      </Reveal>
-
-      <Reveal delay={0.1}>
-        <p className="mt-12 max-w-3xl text-xs leading-relaxed text-[var(--ploy-text-inverse)]/50">
-          {AGORA_METRICS_DISCLAIMER}
-        </p>
       </Reveal>
     </div>
   );

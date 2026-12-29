@@ -24,19 +24,15 @@ export const AGORA_YEAR_ONE_THEME = "From The Agenda to The Alignment";
 export const AGORA_IMPACT_INTRO =
   "In Year 1 (September 2025 to September 2026), AGORA proved a clear proof of concept: kingdom-centred leaders moving influence into institutions and communities. The Fellowship launched, twelve Fellows graduated into twelve capstone organisations and initiatives, and the platform extended through Alumni, Ambassadors, Capital, Leaders Circle, and AGORA London.";
 
-/** Headline metrics; labels note timeframe or method where mixed. */
 export const AGORA_IMPACT_METRICS = [
-  { value: "15", label: "Fellows selected", sub: "Year 1 · Sep 2025 to Sep 2026" },
-  { value: "12", label: "Fellows graduated", sub: "Year 1 · Cohort I" },
-  { value: "12", label: "Capstones incubated", sub: "Organisations and initiatives" },
-  { value: "3,900+", label: "Direct beneficiaries", sub: "Fellow-reported · capstone reach" },
-  { value: "11,700+", label: "Estimated total capstone reach", sub: "Includes conservative indirect estimate" },
-  { value: "3,000+", label: "Summit attendances", sub: "Cumulative · 2025 and 2026 editions (not unique)" },
-  { value: "20+", label: "Countries", sub: "Cohort II interest" },
+  { value: "15", label: "Fellows selected" },
+  { value: "12", label: "Fellows graduated" },
+  { value: "12", label: "Capstones incubated" },
+  { value: "3,900+", label: "Direct beneficiaries" },
+  { value: "11,700+", label: "Estimated total capstone reach" },
+  { value: "3,000+", label: "Summit attendances" },
+  { value: "20+", label: "Countries" },
 ] as const;
-
-export const AGORA_METRICS_DISCLAIMER =
-  "Year 1 fellowship and capstone figures cover September 2025 to September 2026. Direct beneficiaries are Fellow-reported. Where Fellows did not calculate secondary reach, AGORA applies a conservative planning estimate of two additional people influenced per direct beneficiary; the 11,700+ total reflects that approach. Summit attendances are cumulative across programme days for the 2025 and 2026 editions and are not unique individuals. Figures are programme-reported and are not independently audited totals.";
 
 export const AGORA_CAPSTONE_HEADLINE = "From leaders to institutions to communities";
 
