@@ -189,7 +189,7 @@ export function AgoraFaithPage() {
             <div className="space-y-3 border-t border-[var(--ploy-border-primary)] pt-6">
               <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
                 For proposals that need leadership review, submit a brief note. The AGORA team
-                triages every request; please do not email Dr. Akin directly.
+                reviews each submission.
               </p>
               <Button variant="secondary" href={AGORA_EXECUTIVE_REVIEW_CONTACT_PATH} className="w-full sm:w-auto">
                 Request executive review
