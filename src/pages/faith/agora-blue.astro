@@ -1,0 +1,26 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { AgoraFaithPage } from "@/components/pages/agora-faith-page";
+import {
+  AGORA_HEADLINE,
+  AGORA_STEWARD_PORTRAIT,
+  AGORA_TAGLINE,
+} from "@/data/faith-agora";
+import { PUBLIC_NAME } from "@/data/person-identity";
+
+const title = `${AGORA_HEADLINE} · Faith (AGORA blue preview)`;
+const description = `${PUBLIC_NAME} stewards AGORA: ${AGORA_TAGLINE} Kingdom-centred marketplace leadership across Africa.`;
+const site = Astro.site ?? Astro.url.origin;
+const ogImage = new URL(AGORA_STEWARD_PORTRAIT, site).href;
+---
+
+<Layout
+  title={title}
+  description={description}
+  ogImage={ogImage}
+  ogImageAlt={`${PUBLIC_NAME}, founder and steward of AGORA`}
+  preloadImage={AGORA_STEWARD_PORTRAIT}
+  noIndex={true}
+>
+  <AgoraFaithPage client:load variant="agora-blue" />
+</Layout>

@@ -22,182 +22,211 @@ import {
   AGORA_YEAR_ONE_THEME,
 } from "@/data/faith-agora";
 import { PUBLIC_NAME } from "@/data/person-identity";
-export function AgoraFaithPage() {
+import { cn } from "@/lib/utils";
+import "@/styles/agora-faith-blue.css";
+
+export type AgoraFaithVariant = "platform" | "agora-blue";
+
+const linkClassName =
+  "font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors agora-link-accent hover:decoration-[var(--ploy-accent-primary)]";
+
+export function AgoraFaithPage({ variant = "platform" }: { variant?: AgoraFaithVariant }) {
+  const isBlue = variant === "agora-blue";
+
   return (
     <PageShell>
-      <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)]">
-        <div className="mx-auto grid max-w-[var(--ploy-canvas-wide)] lg:grid-cols-[1.05fr_0.95fr]">
-          <div className="flex flex-col justify-center px-6 py-14 md:px-10 md:py-20 lg:px-14 lg:py-24 xl:px-20">
-            <Reveal className="max-w-2xl space-y-6">
-              <p className="ploy-kicker">Faith · AGORA</p>
-              <Heading as="h1" size="display" className="ploy-text-balance">
-                {AGORA_HEADLINE}
-              </Heading>
-              <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)] md:text-xl">
-                {PUBLIC_NAME} founded and stewards{" "}
-                <strong className="font-medium text-[var(--ploy-text-primary)]">AGORA</strong> as a
-                kingdom-centred movement powered by{" "}
-                <a
-                  href="/faith/edencentre"
-                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
-                >
-                  Eden Centre
-                </a>
-                . The work exists to awaken, equip, and deploy marketplace leaders whose influence
-                reaches institutions and systems across Africa.
-              </p>
-              <p className="text-base leading-relaxed text-[var(--ploy-text-secondary)]">
-                {AGORA_TAGLINE}
-              </p>
-              <div className="flex flex-wrap items-center gap-4 pt-2">
-                <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE}>
-                  Visit theagoraproject.org
-                </Button>
-                <a
-                  href={AGORA_PARTNER_CONTACT_PATH}
-                  className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
-                >
-                  Partner with AGORA
-                  <ArrowUpRight className="size-4" aria-hidden />
-                </a>
-              </div>
+      <div {...(isBlue ? { "data-agora-theme": "blue" } : {})}>
+        <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)]">
+          <div className="mx-auto grid max-w-[var(--ploy-canvas-wide)] lg:grid-cols-[1.05fr_0.95fr]">
+            <div
+              className={cn(
+                "flex flex-col justify-center px-6 py-14 md:px-10 md:py-20 lg:px-14 lg:py-24 xl:px-20",
+                isBlue && "agora-hero-copy",
+              )}
+            >
+              <Reveal className="max-w-2xl space-y-6">
+                <p className="ploy-kicker">Faith · AGORA</p>
+                <Heading as="h1" size="display" className="ploy-text-balance">
+                  {AGORA_HEADLINE}
+                </Heading>
+                <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)] md:text-xl">
+                  {PUBLIC_NAME} founded and stewards{" "}
+                  <strong className="font-medium text-[var(--ploy-text-primary)]">AGORA</strong> as a
+                  kingdom-centred movement powered by{" "}
+                  <a href="/faith/edencentre" className={linkClassName}>
+                    Eden Centre
+                  </a>
+                  . The work exists to awaken, equip, and deploy marketplace leaders whose influence
+                  reaches institutions and systems across Africa.
+                </p>
+                <p className="text-base leading-relaxed text-[var(--ploy-text-secondary)]">
+                  {AGORA_TAGLINE}
+                </p>
+                <div className="flex flex-wrap items-center gap-4 pt-2">
+                  <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE}>
+                    Visit theagoraproject.org
+                  </Button>
+                  <a
+                    href={AGORA_PARTNER_CONTACT_PATH}
+                    className={cn(
+                      "inline-flex items-center gap-2 text-sm font-semibold text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors agora-link-accent hover:decoration-[var(--ploy-accent-primary)]",
+                    )}
+                  >
+                    Partner with AGORA
+                    <ArrowUpRight className="size-4" aria-hidden />
+                  </a>
+                </div>
+              </Reveal>
+            </div>
+
+            <Reveal
+              delay={0.12}
+              className="relative min-h-[28rem] overflow-hidden border-t border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] lg:min-h-[32rem] lg:border-l lg:border-t-0"
+            >
+              <OptimizedImage
+                src={AGORA_STEWARD_PORTRAIT}
+                alt={`${PUBLIC_NAME}, founder and steward of AGORA`}
+                priority
+                width={960}
+                height={1200}
+                className="absolute inset-0 size-full object-cover object-[center_15%]"
+              />
+              <div
+                className={cn(
+                  "absolute right-0 top-0 h-24 w-3 bg-[var(--ploy-accent-primary)]",
+                  isBlue && "agora-hero-portrait-accent",
+                )}
+                aria-hidden
+              />
             </Reveal>
           </div>
+        </section>
 
-          <Reveal
-            delay={0.12}
-            className="relative min-h-[28rem] overflow-hidden border-t border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] lg:min-h-[32rem] lg:border-l lg:border-t-0"
-          >
-            <OptimizedImage
-              src={AGORA_STEWARD_PORTRAIT}
-              alt={`${PUBLIC_NAME}, founder and steward of AGORA`}
-              priority
-              width={960}
-              height={1200}
-              className="absolute inset-0 size-full object-cover object-[center_15%]"
-            />
-            <div className="absolute right-0 top-0 h-24 w-3 bg-[var(--ploy-accent-primary)]" aria-hidden />
-          </Reveal>
-        </div>
-      </section>
+        <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-neutral-inverse)] px-6 py-16 text-[var(--ploy-text-inverse)] md:px-10 md:py-24 lg:px-14 xl:px-20">
+          <YearOneBand />
+        </section>
 
-      <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-neutral-inverse)] px-6 py-16 text-[var(--ploy-text-inverse)] md:px-10 md:py-24 lg:px-14 xl:px-20">
-        <YearOneBand />
-      </section>
-
-      <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
-        <div className="mx-auto max-w-[var(--ploy-canvas-main)] space-y-10">
-          <Reveal className="max-w-3xl space-y-4">
-            <p className="ploy-kicker">What AGORA is</p>
-            <Heading as="h2" size="section">
-              Formation that builds beyond the individual
-            </Heading>
-            <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)]">
-              AGORA gathers Christian marketplace leaders who carry the Gospel into business,
-              government, education, media, and every sphere where societies are shaped. Under Dr.
-              Akinpelu&apos;s stewardship, the work is deliberately institutional: formation,
-              credible leadership, and measurable impact, not inspiration alone.
-            </p>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
-        <div className="mx-auto max-w-[var(--ploy-canvas-main)]">
-          <Reveal className="mb-14 max-w-2xl space-y-3">
-            <p className="ploy-kicker">How it works</p>
-            <Heading as="h2" size="section">Three expressions</Heading>
-            <p className="text-[var(--ploy-text-secondary)]">
-              Convene · Form · Fund. Each expression serves a distinct role in the kingdom ecosystem
-              AGORA is building across Africa.
-            </p>
-          </Reveal>
-
-          <Reveal stagger className="grid gap-6 lg:grid-cols-3">
-            {AGORA_CORE_EXPRESSIONS.map((item) => (
-              <RevealItem key={item.title}>
-                <a
-                  href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group flex h-full flex-col border border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)] p-8 transition-colors hover:border-[var(--ploy-border-accent)]"
-                >
-                  <Heading as="h3" size="card" className="group-hover:text-[var(--ploy-accent-primary)]">
-                    {item.title}
-                  </Heading>
-                  <p className="mt-4 flex-1 text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
-                    {item.summary}
-                  </p>
-                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--ploy-text-primary)]">
-                    Learn more
-                    <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </span>
-                </a>
-              </RevealItem>
-            ))}
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
-        <Reveal className="mx-auto flex max-w-[var(--ploy-canvas-main)] flex-col gap-10 border border-[var(--ploy-border-primary)] p-10 md:flex-row md:items-start md:justify-between md:gap-14 md:p-14">
-          <div className="max-w-xl space-y-3">
-            <p className="ploy-kicker">Reach AGORA</p>
-            <Heading as="h2" size="section">
-              Partner with the mission
-            </Heading>
-            <p className="text-[var(--ploy-text-secondary)]">
-              Programmes, stories, and partnership pathways are documented on the dedicated AGORA
-              site. Partnership and executive review requests go through our contact form; the
-              AGORA team reviews each submission.
-            </p>
+        <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
+          <div className="mx-auto max-w-[var(--ploy-canvas-main)] space-y-10">
+            <Reveal className="max-w-3xl space-y-4">
+              <p className="ploy-kicker">What AGORA is</p>
+              <Heading as="h2" size="section">
+                Formation that builds beyond the individual
+              </Heading>
+              <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)]">
+                AGORA gathers Christian marketplace leaders who carry the Gospel into business,
+                government, education, media, and every sphere where societies are shaped. Under Dr.
+                Akinpelu&apos;s stewardship, the work is deliberately institutional: formation,
+                credible leadership, and measurable impact, not inspiration alone.
+              </p>
+            </Reveal>
           </div>
+        </section>
 
-          <div className="flex w-full max-w-md flex-col gap-6 md:shrink-0">
-            <div className="flex flex-col gap-3 sm:flex-row">
-              <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE} className="sm:flex-1">
-                Visit theagoraproject.org
-              </Button>
-              <Button variant="secondary" href={AGORA_PARTNER_CONTACT_PATH} className="sm:flex-1">
-                Email the AGORA team
-              </Button>
-            </div>
+        <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
+          <div className="mx-auto max-w-[var(--ploy-canvas-main)]">
+            <Reveal className="mb-14 max-w-2xl space-y-3">
+              <p className="ploy-kicker">How it works</p>
+              <Heading as="h2" size="section">
+                Three expressions
+              </Heading>
+              <p className="text-[var(--ploy-text-secondary)]">
+                Convene · Form · Fund. Each expression serves a distinct role in the kingdom ecosystem
+                AGORA is building across Africa.
+              </p>
+            </Reveal>
 
-            <div className="space-y-1 border-t border-[var(--ploy-border-primary)] pt-6">
-              <p className="text-xs font-semibold uppercase tracking-wide text-[var(--ploy-text-secondary)]">
-                Partnership desk
-              </p>
-              <p className="text-sm text-[var(--ploy-text-secondary)]">
-                <a
-                  href={`tel:${AGORA_PARTNER_PHONE_TEL}`}
-                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
-                >
-                  {AGORA_PARTNER_PHONE_DISPLAY}
-                </a>
-                <span className="text-[var(--ploy-text-tertiary)]"> · </span>
-                <a
-                  href={AGORA_PARTNER_WHATSAPP_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
-                >
-                  WhatsApp
-                </a>
-              </p>
-            </div>
-
-            <div className="space-y-3 border-t border-[var(--ploy-border-primary)] pt-6">
-              <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
-                For proposals that need leadership review, submit a brief note. The AGORA team
-                reviews each submission.
-              </p>
-              <Button variant="secondary" href={AGORA_EXECUTIVE_REVIEW_CONTACT_PATH} className="w-full sm:w-auto">
-                Request executive review
-              </Button>
-            </div>
+            <Reveal stagger className="grid gap-6 lg:grid-cols-3">
+              {AGORA_CORE_EXPRESSIONS.map((item) => (
+                <RevealItem key={item.title}>
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="agora-card group flex h-full flex-col border border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)] p-8 transition-colors hover:border-[var(--ploy-border-accent)]"
+                  >
+                    <Heading
+                      as="h3"
+                      size="card"
+                      className="transition-colors group-hover:text-[var(--ploy-accent-primary)]"
+                    >
+                      {item.title}
+                    </Heading>
+                    <p className="mt-4 flex-1 text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
+                      {item.summary}
+                    </p>
+                    <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--ploy-text-primary)]">
+                      Learn more
+                      <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </span>
+                  </a>
+                </RevealItem>
+              ))}
+            </Reveal>
           </div>
-        </Reveal>
-      </section>
+        </section>
+
+        <section className="bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
+          <Reveal className="mx-auto flex max-w-[var(--ploy-canvas-main)] flex-col gap-10 border border-[var(--ploy-border-primary)] p-10 md:flex-row md:items-start md:justify-between md:gap-14 md:p-14">
+            <div className="max-w-xl space-y-3">
+              <p className="ploy-kicker">Reach AGORA</p>
+              <Heading as="h2" size="section">
+                Partner with the mission
+              </Heading>
+              <p className="text-[var(--ploy-text-secondary)]">
+                Programmes, stories, and partnership pathways are documented on the dedicated AGORA
+                site. Partnership and executive review requests go through our contact form; the
+                AGORA team reviews each submission.
+              </p>
+            </div>
+
+            <div className="flex w-full max-w-md flex-col gap-6 md:shrink-0">
+              <div className="flex flex-col gap-3 sm:flex-row">
+                <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE} className="sm:flex-1">
+                  Visit theagoraproject.org
+                </Button>
+                <Button variant="secondary" href={AGORA_PARTNER_CONTACT_PATH} className="sm:flex-1">
+                  Email the AGORA team
+                </Button>
+              </div>
+
+              <div className="space-y-1 border-t border-[var(--ploy-border-primary)] pt-6">
+                <p className="text-xs font-semibold uppercase tracking-wide text-[var(--ploy-text-secondary)]">
+                  Partnership desk
+                </p>
+                <p className="text-sm text-[var(--ploy-text-secondary)]">
+                  <a href={`tel:${AGORA_PARTNER_PHONE_TEL}`} className={linkClassName}>
+                    {AGORA_PARTNER_PHONE_DISPLAY}
+                  </a>
+                  <span className="text-[var(--ploy-text-tertiary)]"> · </span>
+                  <a
+                    href={AGORA_PARTNER_WHATSAPP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={linkClassName}
+                  >
+                    WhatsApp
+                  </a>
+                </p>
+              </div>
+
+              <div className="space-y-3 border-t border-[var(--ploy-border-primary)] pt-6">
+                <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
+                  For proposals that need leadership review, submit a brief note. The AGORA team
+                  reviews each submission.
+                </p>
+                <Button
+                  variant="secondary"
+                  href={AGORA_EXECUTIVE_REVIEW_CONTACT_PATH}
+                  className="w-full sm:w-auto"
+                >
+                  Request executive review
+                </Button>
+              </div>
+            </div>
+          </Reveal>
+        </section>
+      </div>
     </PageShell>
   );
 }

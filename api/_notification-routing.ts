@@ -29,7 +29,7 @@ const PLATFORM_PATH_PREFIXES: { platform: ContactPlatform; prefixes: string[] }[
   { platform: "erudio-hub", prefixes: ["/work/erudio-hub"] },
   { platform: "auctus-africa", prefixes: ["/work/auctus-africa"] },
   { platform: "future-africa", prefixes: ["/work/future-africa"] },
-  { platform: "agora", prefixes: ["/faith/agora"] },
+  { platform: "agora", prefixes: ["/faith/agora", "/faith/agora-blue"] },
 ];
 
 /** Enquiry topics that always route to ea@ regardless of platform context. */

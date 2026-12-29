@@ -1,0 +1,46 @@
+/* Scoped AGORA brand skin for /faith/agora-blue — tokens from theagoraproject.org Elementor kit */
+
+[data-agora-theme="blue"] {
+  --agora-brand: #0012be;
+  --agora-brand-deep: #14339e;
+  --agora-surface: #f7f9ff;
+  --agora-surface-tint: #eef3ff;
+  --agora-border: #e2e8f0;
+  --agora-metric: #2b55c5;
+  --agora-ink: #0f1117;
+
+  --ploy-background-primary: #ffffff;
+  --ploy-background-secondary: var(--agora-surface);
+  --ploy-background-elevated: #ffffff;
+  --ploy-accent-primary: var(--agora-metric);
+  --ploy-text-accent: var(--agora-brand);
+  --ploy-interactive-primary: var(--agora-brand);
+  --ploy-interactive-primary-hover: var(--agora-brand-deep);
+  --ploy-border-primary: var(--agora-border);
+  --ploy-border-subtle: var(--agora-border);
+  --ploy-border-accent: var(--agora-brand);
+  --ploy-text-link: var(--agora-brand);
+  --ploy-neutral-inverse: var(--agora-ink);
+  --ploy-interactive-secondary: var(--agora-surface-tint);
+  --ploy-interactive-secondary-hover: #e8efff;
+}
+
+[data-agora-theme="blue"] .agora-hero-copy {
+  background-color: var(--agora-surface-tint);
+}
+
+[data-agora-theme="blue"] .agora-hero-portrait-accent {
+  background-color: var(--agora-brand);
+}
+
+[data-agora-theme="blue"] .agora-link-accent:hover {
+  text-decoration-color: var(--agora-brand);
+}
+
+[data-agora-theme="blue"] .agora-card:hover {
+  border-color: var(--agora-brand);
+}
+
+[data-agora-theme="blue"] .agora-card:hover h3 {
+  color: var(--agora-brand);
+}
