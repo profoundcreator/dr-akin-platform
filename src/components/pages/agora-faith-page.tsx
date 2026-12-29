@@ -148,8 +148,8 @@ export function AgoraFaithPage() {
             </Heading>
             <p className="text-[var(--ploy-text-secondary)]">
               Programmes, stories, and partnership pathways are documented on the dedicated AGORA
-              site. Partnership notes and executive review requests are handled through our
-              contact form so the team can triage and respond.
+              site. Partnership and executive review requests go through our contact form; the
+              AGORA team reviews each submission.
             </p>
           </div>
 

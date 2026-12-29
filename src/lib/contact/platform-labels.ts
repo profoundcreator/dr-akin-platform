@@ -24,7 +24,7 @@ export function contactRoutingHint(platform: string, intent?: string | null): st
 
   if (platform === "agora") {
     if (intent === "executive-review") {
-      return "Your note goes to the AGORA team for triage and internal review. Please do not email Dr. Akin directly.";
+      return "The AGORA team reviews each submission.";
     }
     return "Your enquiry will be routed to the AGORA partnership team.";
   }
