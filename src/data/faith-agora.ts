@@ -22,12 +22,11 @@ export const AGORA_IMPACT_EYEBROW = "Impact at a glance";
 export const AGORA_YEAR_ONE_THEME = "From The Agenda to The Alignment";
 
 export const AGORA_IMPACT_INTRO =
-  "In Year 1 (September 2025 to September 2026), AGORA proved a clear proof of concept: kingdom-centred leaders moving influence into institutions and communities. The Fellowship launched, twelve Fellows graduated into twelve capstone organisations and initiatives, and the platform extended through Alumni, Ambassadors, Capital, Leaders Circle, and AGORA London.";
+  "In Year 1 (September 2025 to September 2026), AGORA proved kingdom-centred leaders moving influence into institutions and communities. The Fellowship now spans 24 Fellows across Africa and 24 capstone projects, while the platform extends through Alumni, Ambassadors, Capital, Leaders Circle, and AGORA London.";
 
 export const AGORA_IMPACT_METRICS = [
-  { value: "15", label: "Fellows selected" },
-  { value: "12", label: "Fellows graduated" },
-  { value: "12", label: "Capstones incubated" },
+  { value: "24", label: "Fellows across Africa" },
+  { value: "24", label: "Capstone projects" },
   { value: "3,900+", label: "Direct beneficiaries" },
   { value: "11,700+", label: "Estimated total capstone reach" },
   { value: "3,000+", label: "Summit attendances" },
@@ -37,7 +36,7 @@ export const AGORA_IMPACT_METRICS = [
 export const AGORA_CAPSTONE_HEADLINE = "From leaders to institutions to communities";
 
 export const AGORA_CAPSTONE_INTRO =
-  "AGORA's investment was designed to multiply. Twelve graduates advanced twelve capstone organisations and initiatives, creating practical channels through which their leadership could serve people and communities.";
+  "AGORA's investment was designed to multiply. 24 Fellows across Africa are building 24 capstone projects, practical channels through which their leadership serves people and communities.";
 
 export const AGORA_CAPSTONE_SECTORS = [
   {
