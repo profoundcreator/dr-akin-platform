@@ -114,15 +114,11 @@ export function EdenCentreFaithPage() {
       <section className="bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
         <Reveal className="mx-auto flex max-w-[var(--ploy-canvas-main)] flex-col gap-8 border border-[var(--ploy-border-primary)] p-10 md:flex-row md:items-center md:justify-between md:p-14">
           <div className="max-w-xl space-y-3">
-            <p className="ploy-eyebrow">Plan a visit</p>
-            <Heading as="h2" size="section">edencentreng.org</Heading>
+            <Heading as="h2" size="section">
+              Go to edencentreng.org
+            </Heading>
             <p className="text-[var(--ploy-text-secondary)]">
-              Services, ministries, events, and how to reach the team are on the main Eden site. For
-              marketplace leadership, see{" "}
-              <a href={EDEN_AGORA_LINK} className={linkClassName}>
-                AGORA
-              </a>
-              .
+              Schedules, ministries, events, and the team&apos;s contact page are on the Eden site.
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
