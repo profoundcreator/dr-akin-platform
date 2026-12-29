@@ -53,7 +53,7 @@ export function WorkHubPage({ content }: WorkHubPageProps) {
               priority
               width={960}
               height={1200}
-              className="absolute inset-0 size-full object-cover object-top"
+              className="absolute inset-0 size-full object-cover object-[center_18%]"
             />
             <div className="absolute right-0 top-0 h-24 w-3 bg-[var(--ploy-accent-primary)]" aria-hidden="true" />
           </Reveal>

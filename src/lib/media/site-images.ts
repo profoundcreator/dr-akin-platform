@@ -7,7 +7,7 @@ export const SITE_IMAGES = {
   portrait: "/images/marketing/dr-akin-portrait.webp",
   /** Formal studio portrait (blue suit) — profile hero. */
   portraitFormal: "/images/marketing/dr-akin-portrait-formal.webp",
-  /** Approachable studio portrait (navy suit) — Meet hub + Work hub. */
+  /** Meet + Work hub hero — lobby portrait (grey suit, standing). */
   portraitApproachable: "/images/marketing/dr-akin-portrait-approachable.webp",
   /** Default link-preview card — stage side profile addressing audience (1200×630 JPEG). Do not replace with portrait bootstrap. */
   socialOg: "/images/marketing/dr-akin-social-og.jpg",
