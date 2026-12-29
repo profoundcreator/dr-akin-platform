@@ -12,9 +12,12 @@ import { submitGeneralEnquiry } from "@/lib/contact/enquiries";
 import {
   isBrandRoutedPlatform,
   readContactSubmissionContext,
+  type ContactIntent,
   type ContactPlatform,
 } from "@/lib/contact/platform-context";
 import { contactRoutingHint } from "@/lib/contact/platform-labels";
+
+const AGORA_CONTACT_TOPICS = ["AGORA partnership", "AGORA executive review"] as const;
 
 const CONTACT_TOPICS = [
   "Government & institutional partnership",
@@ -41,9 +44,22 @@ export function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [platformContext, setPlatformContext] = useState<ContactPlatform | null>(null);
+  const [contactIntent, setContactIntent] = useState<ContactIntent>(null);
 
   useEffect(() => {
-    setPlatformContext(readContactSubmissionContext().platform);
+    const context = readContactSubmissionContext();
+    setPlatformContext(context.platform);
+    setContactIntent(context.intent);
+
+    if (context.platform === "agora") {
+      const defaultSubject =
+        context.intent === "executive-review"
+          ? "AGORA executive review"
+          : "AGORA partnership";
+      setForm((current) =>
+        current.subject ? current : { ...current, subject: defaultSubject },
+      );
+    }
   }, []);
 
   async function handleSubmit(event: FormEvent) {
@@ -69,8 +85,11 @@ export function ContactForm() {
 
   const routingHint =
     platformContext && isBrandRoutedPlatform(platformContext)
-      ? contactRoutingHint(platformContext)
+      ? contactRoutingHint(platformContext, contactIntent)
       : null;
+
+  const subjectOptions =
+    platformContext === "agora" ? [...AGORA_CONTACT_TOPICS] : [...CONTACT_TOPICS];
 
   if (submitted) {
     return (
@@ -120,7 +139,7 @@ export function ContactForm() {
           onChange={(e) => setForm({ ...form, subject: e.target.value })}
         >
           <option value="">Select an enquiry type</option>
-          {CONTACT_TOPICS.map((topic) => (
+          {subjectOptions.map((topic) => (
             <option key={topic} value={topic}>{topic}</option>
           ))}
         </Select>

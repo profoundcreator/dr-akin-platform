@@ -10,14 +10,23 @@ export function platformLabel(platform: string | null): string | null {
       return "Auctus Africa";
     case "future-africa":
       return "Future Africa";
+    case "agora":
+      return "AGORA";
     default:
       return null;
   }
 }
 
-export function contactRoutingHint(platform: string): string | null {
+export function contactRoutingHint(platform: string, intent?: string | null): string | null {
   if (platform === "future-africa") {
-    return "Your enquiry is for Future Africa. It will be sent to the Erudio Hub team for now — they will handle it on behalf of Future Africa until Future Africa has its own inbox.";
+    return "Your enquiry is for Future Africa. It will be sent to the Erudio Hub team for now; they will handle it on behalf of Future Africa until Future Africa has its own inbox.";
+  }
+
+  if (platform === "agora") {
+    if (intent === "executive-review") {
+      return "Your note goes to the AGORA team for triage and internal review. Please do not email Dr. Akin directly.";
+    }
+    return "Your enquiry will be routed to the AGORA partnership team.";
   }
 
   const label = platformLabel(platform);
@@ -40,7 +49,7 @@ export function bookingRoutingHint(area: string): string | null {
 
 export function bookingRequestAreaLabel(area: string | null | undefined): string {
   if (!area || area === "speaking-office") {
-    return "Dr. Akin Akinpelu — speaking & advisory";
+    return "Dr. Akin Akinpelu · speaking & advisory";
   }
   return platformLabel(area) ?? area;
 }

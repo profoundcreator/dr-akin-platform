@@ -5,6 +5,7 @@ export const BRAND_ROUTED_PLATFORMS = [
   "erudio-hub",
   "auctus-africa",
   "future-africa",
+  "agora",
 ] as const;
 export type BrandRoutedPlatform = (typeof BRAND_ROUTED_PLATFORMS)[number];
 
@@ -17,7 +18,10 @@ const PLATFORM_PATH_PREFIXES: { platform: ContactPlatform; prefixes: string[] }[
   { platform: "erudio-hub", prefixes: ["/work/erudio-hub"] },
   { platform: "auctus-africa", prefixes: ["/work/auctus-africa"] },
   { platform: "future-africa", prefixes: ["/work/future-africa"] },
+  { platform: "agora", prefixes: ["/faith/agora"] },
 ];
+
+export type ContactIntent = "executive-review" | null;
 
 function normalizePlatform(value: string | null | undefined): ContactPlatform | null {
   const trimmed = (value ?? "").trim().toLowerCase();
@@ -78,16 +82,23 @@ export function inferPlatformFromPath(path: string | null | undefined): ContactP
   return null;
 }
 
+function normalizeContactIntent(value: string | null): ContactIntent {
+  const trimmed = (value ?? "").trim().toLowerCase();
+  return trimmed === "executive-review" ? "executive-review" : null;
+}
+
 export function readContactSubmissionContext(): {
   platform: ContactPlatform | null;
   referrerPath: string | null;
+  intent: ContactIntent;
 } {
   if (typeof window === "undefined") {
-    return { platform: null, referrerPath: null };
+    return { platform: null, referrerPath: null, intent: null };
   }
 
   const params = new URLSearchParams(window.location.search);
   const queryPlatform = normalizePlatform(params.get("platform"));
+  const intent = normalizeContactIntent(params.get("intent"));
   let referrerPath: string | null = null;
 
   if (document.referrer) {
@@ -102,5 +113,5 @@ export function readContactSubmissionContext(): {
   }
 
   const platform = queryPlatform ?? inferPlatformFromPath(referrerPath);
-  return { platform, referrerPath };
+  return { platform, referrerPath, intent };
 }

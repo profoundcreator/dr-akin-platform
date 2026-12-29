@@ -11,6 +11,8 @@ import {
   AGORA_EXTERNAL_SITE,
   AGORA_HEADLINE,
   AGORA_METRICS_DISCLAIMER,
+  AGORA_EXECUTIVE_REVIEW_CONTACT_PATH,
+  AGORA_PARTNER_CONTACT_PATH,
   AGORA_PARTNER_PHONE_DISPLAY,
   AGORA_PARTNER_PHONE_TEL,
   AGORA_PARTNER_WHATSAPP_URL,
@@ -20,8 +22,6 @@ import {
   AGORA_YEAR_ONE_THEME,
 } from "@/data/faith-agora";
 import { PUBLIC_NAME } from "@/data/person-identity";
-import { openAgoraPartnerMail, openAgoraStewardMail } from "@/lib/faith/agora-contact";
-
 export function AgoraFaithPage() {
   return (
     <PageShell>
@@ -53,14 +53,13 @@ export function AgoraFaithPage() {
                 <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE}>
                   Visit theagoraproject.org
                 </Button>
-                <button
-                  type="button"
-                  onClick={() => openAgoraPartnerMail()}
+                <a
+                  href={AGORA_PARTNER_CONTACT_PATH}
                   className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
                 >
                   Partner with AGORA
                   <ArrowUpRight className="size-4" aria-hidden />
-                </button>
+                </a>
               </div>
             </Reveal>
           </div>
@@ -149,8 +148,8 @@ export function AgoraFaithPage() {
             </Heading>
             <p className="text-[var(--ploy-text-secondary)]">
               Programmes, stories, and partnership pathways are documented on the dedicated AGORA
-              site. Start with the team for partnership enquiries; use stewardship correspondence
-              when a founder-level conversation is appropriate.
+              site. Partnership notes and executive review requests are handled through our
+              contact form so the team can triage and respond.
             </p>
           </div>
 
@@ -159,12 +158,7 @@ export function AgoraFaithPage() {
               <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE} className="sm:flex-1">
                 Visit theagoraproject.org
               </Button>
-              <Button
-                variant="secondary"
-                type="button"
-                className="sm:flex-1"
-                onClick={() => openAgoraPartnerMail()}
-              >
+              <Button variant="secondary" href={AGORA_PARTNER_CONTACT_PATH} className="sm:flex-1">
                 Email the AGORA team
               </Button>
             </div>
@@ -194,16 +188,11 @@ export function AgoraFaithPage() {
 
             <div className="space-y-3 border-t border-[var(--ploy-border-primary)] pt-6">
               <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
-                For founder-level partnership and stewardship conversations, open a direct note to
-                Dr. Akinpelu as AGORA steward.
+                For proposals that need leadership review, submit a brief note. The AGORA team
+                triages every request; please do not email Dr. Akin directly.
               </p>
-              <Button
-                variant="secondary"
-                type="button"
-                className="w-full sm:w-auto"
-                onClick={() => openAgoraStewardMail()}
-              >
-                Stewardship correspondence
+              <Button variant="secondary" href={AGORA_EXECUTIVE_REVIEW_CONTACT_PATH} className="w-full sm:w-auto">
+                Request executive review
               </Button>
             </div>
           </div>

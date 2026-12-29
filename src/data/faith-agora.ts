@@ -3,6 +3,9 @@
 export const AGORA_EXTERNAL_SITE = "https://theagoraproject.org/";
 export const AGORA_PARTNER_EMAIL = "info@theagoraproject.org";
 
+export const AGORA_PARTNER_CONTACT_PATH = "/contact?platform=agora";
+export const AGORA_EXECUTIVE_REVIEW_CONTACT_PATH = "/contact?platform=agora&intent=executive-review";
+
 /** Staff partnership desk (voice and WhatsApp). */
 export const AGORA_PARTNER_PHONE_DISPLAY = "+234 907 598 7697";
 export const AGORA_PARTNER_PHONE_TEL = "+2349075987697";

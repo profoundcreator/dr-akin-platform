@@ -7,6 +7,7 @@ export const BRAND_ROUTED_PLATFORMS = [
   "erudio-hub",
   "auctus-africa",
   "future-africa",
+  "agora",
 ] as const;
 export type BrandRoutedPlatform = (typeof BRAND_ROUTED_PLATFORMS)[number];
 
@@ -19,6 +20,7 @@ export interface BrandInboxes {
   performx: string | null;
   erudio: string | null;
   auctus: string | null;
+  agora: string | null;
 }
 
 const PLATFORM_PATH_PREFIXES: { platform: ContactPlatform; prefixes: string[] }[] = [
@@ -27,6 +29,7 @@ const PLATFORM_PATH_PREFIXES: { platform: ContactPlatform; prefixes: string[] }[
   { platform: "erudio-hub", prefixes: ["/work/erudio-hub"] },
   { platform: "auctus-africa", prefixes: ["/work/auctus-africa"] },
   { platform: "future-africa", prefixes: ["/work/future-africa"] },
+  { platform: "agora", prefixes: ["/faith/agora"] },
 ];
 
 /** Enquiry topics that always route to ea@ regardless of platform context. */
@@ -74,6 +77,7 @@ export function getBrandInboxes(): BrandInboxes {
     performx: readEnv("NOTIFY_PERFORMX") || null,
     erudio: readEnv("NOTIFY_ERUDIO") || null,
     auctus: readEnv("NOTIFY_AUCTUS") || null,
+    agora: readEnv("NOTIFY_AGORA") || null,
   };
 }
 
@@ -94,6 +98,8 @@ function inboxForBrandPlatform(platform: BrandRoutedPlatform, inboxes: BrandInbo
       return inboxes.auctus;
     case "future-africa":
       return inboxes.erudio;
+    case "agora":
+      return inboxes.agora?.trim() || inboxes.admin;
     default:
       return null;
   }
@@ -186,6 +192,8 @@ export function platformLabel(platform: ContactPlatform | null): string | null {
       return "Auctus Africa";
     case "future-africa":
       return "Future Africa";
+    case "agora":
+      return "AGORA";
     default:
       return platform;
   }
