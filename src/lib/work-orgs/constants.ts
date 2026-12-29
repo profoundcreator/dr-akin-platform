@@ -50,7 +50,7 @@ export const STATIC_WORK_ORG_META = [
     pillarTitle: "Enterprise",
     brandLabel: "PERFORMX",
     hubCardDescription:
-      "PerformX Nexus — a catalytic ecosystem where leaders, institutions and sectors converge to perform at a higher level.",
+      "PerformX Nexus, a catalytic ecosystem where leaders, institutions and sectors converge to perform at a higher level.",
   },
   {
     siteKey: "work-erudio-hub",

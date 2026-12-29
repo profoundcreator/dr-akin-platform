@@ -81,7 +81,7 @@ export function NewsletterModal({ open, onClose }: NewsletterModalProps) {
               Occasional updates
             </Heading>
             <p className="text-sm text-[var(--ploy-text-secondary)]">
-              Insights, events, and announcements — no spam.
+              Insights, events, and announcements. No spam.
             </p>
           </div>
           <button

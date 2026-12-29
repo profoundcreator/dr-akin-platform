@@ -16,7 +16,7 @@ function encode(value: string): string {
 
 /** Build platform share URLs for a public page. */
 export function buildShareLinks({ title, summary, url }: ShareLinkInput): ShareLinkOption[] {
-  const text = summary ? `${title} — ${summary}` : title;
+  const text = summary ? `${title} | ${summary}` : title;
   const emailBody = summary ? `${summary}\n\n${url}` : url;
 
   return [

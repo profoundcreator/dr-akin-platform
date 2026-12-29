@@ -33,7 +33,7 @@ const BOARDS = [
 export function BoardGovernancePage() {
   return (
     <PageShell>
-      {/* Hero — graphic column like Ploy */}
+      {/* Hero | graphic column like Ploy */}
       <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)]">
         <div className="mx-auto grid max-w-[var(--ploy-canvas-wide)] lg:grid-cols-[1.08fr_0.92fr]">
           <div className="flex flex-col justify-center px-6 py-14 md:px-10 md:py-20 lg:px-14 lg:py-24 xl:px-20">
@@ -46,7 +46,7 @@ export function BoardGovernancePage() {
               </Heading>
               <p className="max-w-2xl text-lg leading-relaxed text-[var(--ploy-text-secondary)] md:text-xl">
                 {PUBLIC_NAME} serves on boards and advisory bodies spanning housing, research,
-                education and continental policy—bringing strategic clarity and long-term
+                education and continental policy, bringing strategic clarity and long-term
                 stewardship to every institution.
               </p>
               <div className="flex flex-wrap items-center gap-4">
@@ -92,7 +92,7 @@ export function BoardGovernancePage() {
         </div>
       </section>
 
-      {/* The Approach — dark */}
+      {/* The Approach | dark */}
       <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-neutral-inverse)] px-6 py-20 text-[var(--ploy-text-inverse)] md:px-10 md:py-28 lg:px-14 xl:px-20">
         <div className="mx-auto grid max-w-[var(--ploy-canvas-main)] gap-12 lg:grid-cols-2">
           <Reveal className="space-y-6">
@@ -104,7 +104,7 @@ export function BoardGovernancePage() {
             </Heading>
             <p className="text-lg leading-relaxed text-[var(--ploy-text-inverse)]/75">
               Boards exist to ensure accountability, strategic clarity, and long-term institutional
-              health—not merely compliance. {PUBLIC_NAME} brings this lens to every governance role.
+              health, not merely compliance. {PUBLIC_NAME} brings this lens to every governance role.
             </p>
           </Reveal>
           <Reveal delay={0.1} className="space-y-8">

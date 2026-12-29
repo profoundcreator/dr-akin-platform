@@ -14,7 +14,7 @@ const PORTRAIT_URL = SITE_IMAGES.speakingHero;
 
 const STATS = [
   { value: PERSON_IDENTITY.metrics.peopleReached, label: "People reached through talks, training and coaching" },
-  { value: PERSON_IDENTITY.metrics.countries, label: "Countries and counting—across global stages and executive rooms" },
+  { value: PERSON_IDENTITY.metrics.countries, label: "Countries and counting, across global stages and executive rooms" },
   { value: "3", label: "Connected themes shaping leaders and institutions" },
 ];
 
@@ -67,7 +67,7 @@ export function SpeakingPage() {
               <Heading as="h1" size="display" className="ploy-text-balance">
                 A speaker who moves rooms
                 <span className="block text-[var(--ploy-text-secondary)]">
-                  — from the main stage to the boardroom.
+                  from the main stage to the boardroom.
                 </span>
               </Heading>
               <p className="max-w-2xl text-lg leading-relaxed text-[var(--ploy-text-secondary)] md:text-xl">
@@ -88,7 +88,7 @@ export function SpeakingPage() {
           <Reveal delay={0.15} className="relative min-h-[28rem] border-t border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] lg:min-h-[32rem] lg:border-l lg:border-t-0">
             <OptimizedImage
               src={PORTRAIT_URL}
-              alt={`${PUBLIC_NAME} — keynote speaker`}
+              alt={`${PUBLIC_NAME}, keynote speaker`}
               priority
               width={960}
               height={1200}
@@ -146,7 +146,7 @@ export function SpeakingPage() {
           <div className="max-w-3xl space-y-4">
             <Heading as="h2" size="section">Stages & platforms</Heading>
             <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)]">
-              Keynotes and trainings delivered for respected institutions globally — including
+              Keynotes and trainings delivered for respected institutions globally, including
               government, enterprise, multilateral, and faith communities.
             </p>
           </div>
@@ -165,7 +165,7 @@ export function SpeakingPage() {
           <div className="space-y-4">
             <Heading as="h2" size="section">Invite Akin Akinpelu to your engagement</Heading>
             <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)]">
-              For keynotes, executive workshops, or corporate retreats — submit a structured
+              For keynotes, executive workshops, or corporate retreats, submit a structured
               invitation and our team will respond within 3–5 business days.
             </p>
             <p className="text-sm text-[var(--ploy-text-secondary)]">hello@theakinakinpelu.org</p>

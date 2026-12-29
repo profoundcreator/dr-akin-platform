@@ -16,13 +16,13 @@ interface InsightDetailBySlugProps {
 }
 
 function applyClientSeo(insight: PlatformInsight) {
-  document.title = `${insight.title} — Insights`;
+  document.title = `${insight.title} | Insights`;
 
   const descriptionMeta = document.querySelector('meta[name="description"]');
   if (descriptionMeta) descriptionMeta.setAttribute("content", insight.summary);
 
   const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.setAttribute("content", `${insight.title} — Insights`);
+  if (ogTitle) ogTitle.setAttribute("content", `${insight.title} | Insights`);
 
   const ogDescription = document.querySelector('meta[property="og:description"]');
   if (ogDescription) ogDescription.setAttribute("content", insight.summary);

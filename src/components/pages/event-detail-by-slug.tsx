@@ -19,7 +19,7 @@ interface EventDetailBySlugProps {
 }
 
 function applyClientSeo(event: PlatformEvent) {
-  document.title = `${event.title} — Events`;
+  document.title = `${event.title} | Events`;
 
   const description = getEventMetaDescription(event);
   const coverUrl = getEventCoverUrl(event.coverImagePath);
@@ -28,7 +28,7 @@ function applyClientSeo(event: PlatformEvent) {
   if (descriptionMeta) descriptionMeta.setAttribute("content", description);
 
   const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.setAttribute("content", `${event.title} — Events`);
+  if (ogTitle) ogTitle.setAttribute("content", `${event.title} | Events`);
 
   const ogDescription = document.querySelector('meta[property="og:description"]');
   if (ogDescription) ogDescription.setAttribute("content", description);

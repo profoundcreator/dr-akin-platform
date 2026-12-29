@@ -28,7 +28,7 @@ export function NotFoundPage() {
               <p className="mx-auto max-w-lg text-base leading-relaxed text-[var(--ploy-text-secondary)]">
                 The address you entered may have moved, been retired, or never
                 existed in this chapter of the platform. The work continues
-                across governance, enterprise, and education — elsewhere on this
+                across governance, enterprise, and education, elsewhere on this
                 site.
               </p>
             </div>

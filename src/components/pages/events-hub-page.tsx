@@ -95,7 +95,7 @@ export function EventsHubPage() {
           >
             <div>
               <p className="font-serif text-[6rem] leading-none text-[var(--ploy-border-primary)] md:text-[8rem]">
-                {upcoming.length || "—"}
+                {upcoming.length}
               </p>
               <p className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-[var(--ploy-accent-primary)]">
                 Upcoming

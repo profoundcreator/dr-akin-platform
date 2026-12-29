@@ -30,7 +30,7 @@ export const GET: APIRoute = async ({ site }) => {
   const body = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<rss version="2.0"><channel>',
-    `<title>${xml(PERSON_IDENTITY.publicName)} — Insights</title>`,
+    `<title>${xml(PERSON_IDENTITY.publicName)} | Insights</title>`,
     `<link>${xml(new URL("/insights", base).href)}</link>`,
     "<description>Essays and field notes on African governance, enterprise development, education, and leadership.</description>",
     ...items,

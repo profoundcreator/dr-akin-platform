@@ -83,7 +83,7 @@ export function ProfilePage() {
                 Building institutions and leadership for Africa’s long-term transformation.
               </Heading>
               <p className="max-w-2xl text-lg leading-relaxed text-[var(--ploy-text-secondary)] md:text-xl">
-                {PUBLIC_NAME} works across governance, enterprise and education—strengthening
+                {PUBLIC_NAME} works across governance, enterprise and education, strengthening
                 institutions, developing leaders and building strategic partnerships.
               </p>
               <div className="flex flex-wrap items-center gap-4">
@@ -226,7 +226,7 @@ export function ProfilePage() {
           <div className="max-w-3xl space-y-4">
             <Heading as="h2" size="section">A global platform</Heading>
             <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)]">
-              {PUBLIC_NAME}’s work reaches leaders across continents — from executive
+              {PUBLIC_NAME}’s work reaches leaders across continents, from executive
               boardrooms to public policy forums, education systems and supported faith engagements.
             </p>
           </div>
@@ -278,7 +278,7 @@ export function ProfilePage() {
             To discover, develop, and deploy people and systems to their full potential.
           </Heading>
           <p className="text-lg leading-relaxed text-[var(--ploy-text-inverse)]/75">
-            Every engagement — whether coaching, speaking, or governance — is oriented toward
+            Every engagement, whether coaching, speaking, or governance, is oriented toward
             building leaders and institutions that endure beyond the moment.
           </p>
         </Reveal>

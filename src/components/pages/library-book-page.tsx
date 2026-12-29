@@ -17,7 +17,7 @@ interface LibraryBookPageProps {
 }
 
 function applyClientSeo(book: PlatformBook) {
-  document.title = `${book.title} — Library`;
+  document.title = `${book.title} | Library`;
 
   const description = book.year
     ? `${book.title} by Akin Akinpelu, Ph.D., Amb., FLPi (${book.year})`
@@ -27,7 +27,7 @@ function applyClientSeo(book: PlatformBook) {
   if (descriptionMeta) descriptionMeta.setAttribute("content", description);
 
   const ogTitle = document.querySelector('meta[property="og:title"]');
-  if (ogTitle) ogTitle.setAttribute("content", `${book.title} — Library`);
+  if (ogTitle) ogTitle.setAttribute("content", `${book.title} | Library`);
 
   const ogDescription = document.querySelector('meta[property="og:description"]');
   if (ogDescription) ogDescription.setAttribute("content", description);

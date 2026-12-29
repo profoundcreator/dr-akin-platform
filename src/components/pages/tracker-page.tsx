@@ -225,7 +225,7 @@ export function TrackerPage({ reference: initialRef }: TrackerPageProps) {
                       <Calendar className="size-4 shrink-0 text-[var(--ploy-text-tertiary)]" />
                       <div>
                         <dt className="text-[var(--ploy-text-tertiary)]">Preferred date</dt>
-                        <dd className="font-medium">{request.form.preferredDate || "—"}</dd>
+                        <dd className="font-medium">{request.form.preferredDate || "Not set"}</dd>
                       </div>
                     </div>
                     <div className="flex gap-3">
@@ -350,7 +350,7 @@ export function TrackerPage({ reference: initialRef }: TrackerPageProps) {
                 {request.documents.length === 0 ? (
                   <p className="text-sm text-[var(--ploy-text-tertiary)]">
                     {request.status === "Information Required"
-                      ? "Email requested documents to the Executive Assistant team — they will attach files to your booking. Online upload is coming soon."
+                      ? "Email requested documents to the Executive Assistant team. They will attach files to your booking. Online upload is coming soon."
                       : "No documents uploaded yet."}
                   </p>
                 ) : (

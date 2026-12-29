@@ -58,10 +58,10 @@ export const LOGISTICS_PLACEHOLDER =
   "e.g. Business-class flights covered, hotel for 2 nights, airport pickup and local driver";
 
 export const LOGISTICS_NOT_APPLICABLE_VALUE =
-  "Not applicable — no logistics support required from our side at this stage.";
+  "Not applicable. No logistics support required from our side at this stage.";
 
 export const PROTOCOL_NOT_APPLICABLE_VALUE =
-  "Not applicable — no special security or reception requirements for this engagement.";
+  "Not applicable. No special security or reception requirements for this engagement.";
 
 export function isLogisticsNotApplicable(value: string | null | undefined): boolean {
   return (value ?? "").trim() === LOGISTICS_NOT_APPLICABLE_VALUE;
@@ -132,7 +132,7 @@ export function formatEventLocation(form: Pick<BookingFormData, "format" | "city
   if (city && country) return `${city}, ${country}`;
   if (city) return city;
   if (country) return country;
-  return "—";
+  return "Not set";
 }
 
 export function validateStepForFormat(

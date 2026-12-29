@@ -19,7 +19,7 @@ export function BookPage() {
               <p className="text-lg leading-relaxed text-[var(--ploy-text-secondary)]">
                 Complete the form below to invite Akin Akinpelu for a keynote,
                 panel, workshop, or advisory session. Submission does not constitute
-                acceptance — our team will review and respond within 3–5 business days.
+                acceptance. Our team will review and respond within 3 to 5 business days.
               </p>
             </Reveal>
 

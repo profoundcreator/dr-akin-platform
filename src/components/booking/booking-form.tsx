@@ -198,7 +198,7 @@ export function BookingForm({
             Request submitted successfully
           </Heading>
           <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
-            Save your booking reference — you&apos;ll need it to track status.
+            Save your booking reference. You&apos;ll need it to track status.
           </p>
           <div className="mx-auto flex max-w-sm items-center justify-center gap-2 rounded-[var(--ploy-radius-lg)] border border-[var(--ploy-border-subtle)] bg-[var(--ploy-background-secondary)] px-4 py-3">
             <code className="text-lg font-semibold tracking-wide text-[var(--ploy-text-primary)]">
@@ -217,7 +217,7 @@ export function BookingForm({
             Our team will review your invitation and respond within 3–5 business days.
             {!isSupabaseConfigured && (
               <span className="mt-2 block text-xs text-[var(--ploy-text-tertiary)]">
-                Running in local demo mode — configure Supabase for persistent storage.
+                Running in local demo mode. Configure Supabase for persistent storage.
               </span>
             )}
           </p>
@@ -277,7 +277,7 @@ export function BookingForm({
           ))}
         </div>
         <p className="text-sm text-[var(--ploy-text-secondary)]">
-          Step {step} of 4 — {stepDescriptionForFormat(step, form.format)}
+          Step {step} of 4: {stepDescriptionForFormat(step, form.format)}
         </p>
       </div>
 

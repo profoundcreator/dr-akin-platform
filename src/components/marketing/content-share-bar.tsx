@@ -38,7 +38,7 @@ export function ContentShareBar({ title, summary, url, className }: ContentShare
       setShareError(null);
       window.setTimeout(() => setCopied(false), 2000);
     } catch {
-      setShareError("Copy failed — select the link from your browser bar.");
+      setShareError("Copy failed. Select the link from your browser bar.");
     }
   }, [shareUrl]);
 

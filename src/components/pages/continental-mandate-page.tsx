@@ -11,7 +11,7 @@ import { AU_TITLE, PUBLIC_NAME } from "@/data/person-identity";
 const STATS = [
   {
     value: "Agenda 2063",
-    label: "The Africa We Want — the AU's strategic framework.",
+    label: "The Africa We Want: the AU's strategic framework.",
   },
   {
     value: "Political",
@@ -40,7 +40,7 @@ const MANDATE = [
     letter: "b",
     title: "Strategic Engagement",
     description:
-      "Connecting governments, institutions, and enterprise — ensuring continental policy translates into practical leadership and measurable outcomes.",
+      "Connecting governments, institutions, and enterprise, ensuring continental policy translates into practical leadership and measurable outcomes.",
   },
   {
     letter: "c",
@@ -96,7 +96,7 @@ export function ContinentalMandatePage() {
             </div>
             <div className="border-t border-[var(--ploy-accent-primary)] pt-6">
               <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
-                Agenda 2063 — The Africa We Want
+                Agenda 2063: The Africa We Want
               </p>
             </div>
           </Reveal>
@@ -130,7 +130,7 @@ export function ContinentalMandatePage() {
             <p className="text-lg leading-relaxed text-[var(--ploy-text-inverse)]/75">
               Agenda 2063 is the African Union&apos;s blueprint for an integrated, prosperous,
               and peaceful continent. His work sits at the intersection of governance, strategic
-              engagement and leadership development—connecting the continent&apos;s aspirations to
+              engagement and leadership development, connecting the continent&apos;s aspirations to
               the institutions and people who can carry them forward.
             </p>
           </Reveal>

@@ -75,7 +75,7 @@ export function HeroSection() {
               </span>
             </Heading>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[var(--ploy-text-secondary)] md:text-xl">
-              {PUBLIC_NAME} works across governance, enterprise and education—strengthening
+              {PUBLIC_NAME} works across governance, enterprise and education, strengthening
               institutions, developing leaders and building partnerships that advance Africa’s
               long-term transformation.
             </p>

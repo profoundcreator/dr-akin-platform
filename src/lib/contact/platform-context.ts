@@ -45,7 +45,7 @@ export function bookingPathForPlatform(platform: BrandRoutedPlatform): string {
 export type BookingRequestArea = "speaking-office" | BrandRoutedPlatform;
 
 export const BOOKING_REQUEST_AREAS: { value: BookingRequestArea; label: string }[] = [
-  { value: "speaking-office", label: "Dr. Akin Akinpelu — speaking & advisory" },
+  { value: "speaking-office", label: "Dr. Akin Akinpelu, speaking and advisory" },
   { value: "aald", label: "AALD" },
   { value: "performx", label: "PerformX Nexus" },
   { value: "erudio-hub", label: "Erudio Hub" },

@@ -43,7 +43,7 @@ export function SiteHeader() {
       <div className="mx-auto flex h-20 max-w-[var(--ploy-canvas-wide)] items-center justify-between gap-6 px-6 md:px-10 lg:px-14 xl:px-20">
         <a
           href="/"
-          aria-label={`${PERSON_IDENTITY.publicName} — Home`}
+          aria-label={`${PERSON_IDENTITY.publicName} | Home`}
           className="inline-flex shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ploy-border-accent)] focus-visible:ring-offset-2"
         >
           <BrandLogo variant="header" priority />

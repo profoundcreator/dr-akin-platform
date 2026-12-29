@@ -24,7 +24,7 @@ export interface PageContent {
 export const SITE_PAGES: Record<string, PageContent> = {
   work: {
     slug: "work",
-    title: `Work — ${PUBLIC_NAME}`,
+    title: `Work | ${PUBLIC_NAME}`,
     kicker: "Governance · Enterprise · Education",
     headline: "Three strategic pillars. Six platforms.",
     headlineSecondary: "One commitment to Africa’s progress.",
@@ -48,16 +48,16 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "work-future-africa": {
     slug: "work/future-africa",
-    title: "Future Africa — Governance and Continental Collaboration",
+    title: "Future Africa | Governance and Continental Collaboration",
     kicker: "Governance · Continental collaboration",
-    headline: "Reimagining Africa’s future—",
+    headline: "Reimagining Africa’s future",
     headlineSecondary: "one institution, economy and life at a time.",
     description:
       "Future Africa is a continental platform designed to accelerate the aspirations of Agenda 2063 through collaboration, leadership and strategic action. It brings governments, development institutions, academia, business, civil society, traditional institutions, the African diaspora and citizens into a shared platform for implementation.",
     sections: [
       {
         title: "From aspiration to coordinated action",
-        body: "Africa’s opportunity is matched by the scale of the work required. Future Africa exists to strengthen and connect existing efforts—not to create parallel structures—by cultivating ethical leadership, investing in human capital and building partnerships across sectors and borders.",
+        body: "Africa’s opportunity is matched by the scale of the work required. Future Africa exists to strengthen and connect existing efforts, not to create parallel structures, by cultivating ethical leadership, investing in human capital and building partnerships across sectors and borders.",
       },
       {
         title: "Flagship initiatives",
@@ -79,9 +79,9 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "work-aald": {
     slug: "work/aald",
-    title: "AALD — Learning & Development for African Enterprise",
+    title: "AALD | Learning & Development for African Enterprise",
     kicker: "Enterprise · Consulting · Training · Research",
-    headline: "Building stronger African organisations—",
+    headline: "Building stronger African organisations",
     headlineSecondary: "through consulting, training and research.",
     description:
       `${AALD_COMPANY_NAME} partners with corporates across Africa and African institutions in the diaspora to strengthen leadership, sharpen strategy and build cultures that perform at scale.`,
@@ -98,7 +98,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
       },
       {
         title: "Who we serve",
-        body: "We work with African corporates, public institutions, NGOs and diaspora organisations that need practical leadership and performance systems—not generic playbooks.",
+        body: "We work with African corporates, public institutions, NGOs and diaspora organisations that need practical leadership and performance systems, not generic playbooks.",
         bullets: [
           "Corporate leadership teams and boards",
           "Public-sector and institutional leaders",
@@ -108,7 +108,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
       },
       {
         title: "Why AALD",
-        body: "Founded and led by Akin Akinpelu, Ph.D., Amb., FLPi, AALD combines continental perspective with disciplined execution—helping organisations turn ambition into measurable performance.",
+        body: "Founded and led by Akin Akinpelu, Ph.D., Amb., FLPi, AALD combines continental perspective with disciplined execution, helping organisations turn ambition into measurable performance.",
         bullets: [
           "Continental reach across 20+ countries",
           "1,000,000+ people reached through leadership work",
@@ -118,7 +118,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
       },
       {
         title: "Part of a broader ecosystem",
-        body: "AALD sits within the Enterprise pillar alongside PerformX Nexus—connecting organisational development with high-performance leadership convenings.",
+        body: "AALD sits within the Enterprise pillar alongside PerformX Nexus, connecting organisational development with high-performance leadership convenings.",
         bullets: [
           "PerformX Nexus catalytic ecosystem",
           "PerformX Summit 2026",
@@ -134,7 +134,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "work-erudio-hub": {
     slug: "work/erudio-hub",
-    title: "Erudio Hub — Educational Reform",
+    title: "Erudio Hub | Educational Reform",
     kicker: "Erudio Hub · Educational Reform",
     headline: "Reforming how a continent teaches",
     headlineSecondary: "and governs.",
@@ -157,7 +157,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "work-performx": {
     slug: "work/performx",
-    title: "PerformX Nexus — The Catalytic Ecosystem",
+    title: "PerformX Nexus | The Catalytic Ecosystem",
     kicker: "PerformX Nexus · Enterprise",
     headline: "Building bold.",
     headlineSecondary: "Executing smart. Performing beyond.",
@@ -168,9 +168,9 @@ export const SITE_PAGES: Record<string, PageContent> = {
         title: "Three pillars",
         body: "PerformX Nexus integrates convening, advisory council work and impact programmes into one ecosystem.",
         bullets: [
-          "PerformX Summit — flagship leadership convening (delegates, speakers, sponsors)",
-          "Horizon Council — strategic advisory circle for sector leaders",
-          "Impact Core — programmes that translate summit insights into sustained organisational performance",
+          "PerformX Summit: flagship leadership convening (delegates, speakers, sponsors)",
+          "Horizon Council: strategic advisory circle for sector leaders",
+          "Impact Core: programmes that translate summit insights into sustained organisational performance",
         ],
       },
       {
@@ -193,7 +193,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
       },
       {
         title: "Partnerships",
-        body: "Sector ownership and sponsorship packages are available on request. Public pages do not list pricing—start a conversation with the team.",
+        body: "Sector ownership and sponsorship packages are available on request. Public pages do not list pricing, start a conversation with the team.",
         bullets: [
           "Request partnership deck via contact",
           "Parent brand: AALD",
@@ -210,7 +210,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "work-auctus-africa": {
     slug: "work/auctus-africa",
-    title: "Auctus Africa — Education and Social Transformation",
+    title: "Auctus Africa | Education and Social Transformation",
     kicker: "Education · Social transformation",
     headline: "Turning potential into opportunity",
     headlineSecondary: "across African communities.",
@@ -254,7 +254,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "meet-profile": {
     slug: "meet-akin/profile",
-    title: `Profile — ${PUBLIC_NAME}`,
+    title: `Profile | ${PUBLIC_NAME}`,
     kicker: "Profile · Biography & credentials",
     headline: "Biography and credentials",
     description:
@@ -275,7 +275,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "meet-au": {
     slug: "meet-akin/au-ambassador",
-    title: "Continental Mandate — AU Agenda 2063",
+    title: "Continental Mandate | AU Agenda 2063",
     kicker: "Continental Mandate · AU Agenda 2063",
     headline: "Advancing governance and strategic engagement",
     headlineSecondary: "across Africa.",
@@ -291,7 +291,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   "meet-edu": {
     slug: "meet-akin/edu-governance",
-    title: `Board Governance — ${PUBLIC_NAME}`,
+    title: `Board Governance | ${PUBLIC_NAME}`,
     kicker: "Board Governance · Advisory",
     headline: "Boards, advisory roles, and",
     headlineSecondary: "governance excellence.",
@@ -300,14 +300,14 @@ export const SITE_PAGES: Record<string, PageContent> = {
     sections: [
       {
         title: "Governance focus",
-        body: "Supporting boards through complexity — from succession planning to stakeholder alignment and ethical leadership.",
+        body: "Supporting boards through complexity, from succession planning to stakeholder alignment and ethical leadership.",
       },
     ],
     cta: { label: "Inquire for advisory", href: "/book-dr-akin" },
   },
   "meet-speaking": {
     slug: "meet-akin/speaking",
-    title: `Keynote Speaking — ${PUBLIC_NAME}`,
+    title: `Keynote Speaking | ${PUBLIC_NAME}`,
     kicker:
       `${PUBLIC_NAME} · Keynote Speaker`,
     headline: "A speaker who moves rooms",
@@ -335,7 +335,7 @@ export const SITE_PAGES: Record<string, PageContent> = {
   },
   resources: {
     slug: "resources",
-    title: "Resources — Library & Archives",
+    title: "Resources | Library & Archives",
     kicker: "Resources · Library · Archives",
     headline: "Books, frameworks, and leadership resources",
     headlineSecondary: "for builders of institutions.",
@@ -416,7 +416,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
     summary:
       "How high-performing organisations embed values into daily decisions, not just boardroom slides.",
     date: "2026-01-15",
-    body: "Culture is not a poster on the wall — it is the operating system of every institution. Leaders who treat culture as a strategic asset invest in the behaviours, rituals, and accountability structures that make values visible in daily decisions.",
+    body: "Culture is not a poster on the wall. It is the operating system of every institution. Leaders who treat culture as a strategic asset invest in the behaviours, rituals, and accountability structures that make values visible in daily decisions.",
   },
   {
     slug: "executive-mindset-shift",
@@ -472,7 +472,7 @@ export const LIBRARY_BOOKS: LibraryBook[] = [
     category: "Marketplace Ministry",
     cover: SITE_IMAGES.books["the-agenda"],
     description:
-      "A globally minded call to believers and leaders shaping culture, law, government, and business—a blueprint for stepping into the rooms where civilization is being formed.",
+      "A globally minded call to believers and leaders shaping culture, law, government, and business, a blueprint for stepping into the rooms where civilization is being formed.",
     featured: true,
     purchaseLinks: [{ label: "Selfany", url: "https://selfany.com/theagendabook" }],
   },
@@ -494,7 +494,7 @@ export const LIBRARY_BOOKS: LibraryBook[] = [
     category: "High Performance",
     cover: SITE_IMAGES.books["from-the-streets-to-forbes"],
     description:
-      "The journey from humble beginnings to global recognition — and the disciplines that sustain leaders under pressure.",
+      "The journey from humble beginnings to global recognition, and the disciplines that sustain leaders under pressure.",
     purchaseLinks: [
       { label: "Paystack (Paperback - NGN)", url: "https://paystack.com/buy/streets-to-forbes-hardcopy" },
       { label: "Paystack (eBook - NGN)", url: "https://paystack.com/buy/streets-to-forbes-ebook" },
@@ -526,7 +526,7 @@ export const LIBRARY_BOOKS: LibraryBook[] = [
     category: "Marketplace Ministry",
     cover: SITE_IMAGES.books["stay-in-your-process"],
     description:
-      "Why process discipline — not shortcuts — is the foundation of lasting success in leadership and enterprise.",
+      "Why process discipline, not shortcuts, is the foundation of lasting success in leadership and enterprise.",
     purchaseLinks: [
       {
         label: "Flutterwave (Paperback & Audio Book - USD)",
@@ -569,7 +569,7 @@ export const LIBRARY_BOOKS: LibraryBook[] = [
     category: "Marketplace Ministry",
     cover: SITE_IMAGES.books.dominion,
     description:
-      "Reclaiming God-given authority in culture, commerce, and public life — for leaders called to shape nations.",
+      "Reclaiming God-given authority in culture, commerce, and public life, for leaders called to shape nations.",
     purchaseLinks: [
       { label: "Paystack (Paperback - NGN)", url: "https://paystack.com/buy/dominion" },
       { label: "Paystack (eBook - NGN)", url: "https://paystack.com/buy/dominion-soft-copy" },
@@ -585,7 +585,7 @@ export const LIBRARY_BOOKS: LibraryBook[] = [
     category: "Academic Excellence",
     cover: SITE_IMAGES.books["the-seven-star-student"],
     description:
-      "A framework for students building leadership, innovation, and community impact — aligned with the disciplines that shape Africa's next generation of builders.",
+      "A framework for students building leadership, innovation, and community impact, aligned with the disciplines that shape Africa's next generation of builders.",
     purchaseLinks: [
       { label: "Paystack (eBook - NGN)", url: "https://paystack.com/buy/7-star-student" },
       {

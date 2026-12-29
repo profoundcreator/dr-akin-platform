@@ -119,7 +119,7 @@ export function ResourcesHubPage({ content }: ResourcesHubPageProps) {
             <Reveal delay={0.1} className="rounded-xl bg-[var(--ploy-background-secondary)] p-8 md:p-14">
               <img
                 src={featuredBook.coverUrl}
-                alt={`${featuredBook.title}${featuredBook.subtitle ? ` — ${featuredBook.subtitle}` : ""}`}
+                alt={`${featuredBook.title}${featuredBook.subtitle ? `, ${featuredBook.subtitle}` : ""}`}
                 className="mx-auto w-full max-w-lg object-contain"
               />
             </Reveal>

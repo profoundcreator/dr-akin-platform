@@ -1,4 +1,4 @@
-/** Public copy for /faith/edencentre — aligned with edencentreng.org. */
+/** Public copy for /faith/edencentre | aligned with edencentreng.org. */
 
 export const EDEN_EXTERNAL_SITE = "https://edencentreng.org/";
 export const EDEN_GET_IN_TOUCH_URL = "https://edencentreng.org/get-in-touch/";

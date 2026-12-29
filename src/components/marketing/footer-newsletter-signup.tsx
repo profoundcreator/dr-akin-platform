@@ -50,7 +50,7 @@ export function NewsletterSignupForm() {
         engagementContext,
       });
       setStatus("success");
-      setMessage("Thank you — you're on the list.");
+      setMessage("Thank you. You're on the list.");
       setEmail("");
       setName("");
       setMarketingOptIn(false);

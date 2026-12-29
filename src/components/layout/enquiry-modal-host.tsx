@@ -11,7 +11,7 @@ declare global {
 }
 
 /**
- * Global enquiry modal host — mounted inside PageShell so it hydrates
+ * Global enquiry modal host | mounted inside PageShell so it hydrates
  * with the header/footer Inquire buttons in the same React island.
  */
 export function EnquiryModalHost() {

@@ -44,7 +44,7 @@ export function SummitInterestForm({ eventSlug, eventTitle }: SummitInterestForm
         engagementContext: { eventSlug, eventTitle },
       });
       setStatus("success");
-      setMessage("Thank you — we'll keep you posted on PerformX Summit 2026.");
+      setMessage("Thank you. We'll keep you posted on PerformX Summit 2026.");
       setName("");
       setEmail("");
       setMarketingOptIn(false);
@@ -62,7 +62,7 @@ export function SummitInterestForm({ eventSlug, eventTitle }: SummitInterestForm
           Stay informed about {eventTitle}
         </h2>
         <p className="mt-3 text-[var(--ploy-text-secondary)]">
-          Receive announcements about dates, speakers, and registration — no spam, unsubscribe anytime.
+          Receive announcements about dates, speakers, and registration. No spam; unsubscribe anytime.
         </p>
         <form onSubmit={handleSubmit} className="mt-8 space-y-4">
           <Input
