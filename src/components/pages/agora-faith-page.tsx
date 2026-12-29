@@ -45,7 +45,7 @@ export function AgoraFaithPage({ variant = "platform" }: { variant?: AgoraFaithV
               )}
             >
               <Reveal className="max-w-2xl space-y-6">
-                <p className="ploy-kicker">Faith · AGORA</p>
+                <p className="ploy-eyebrow">Faith · AGORA</p>
                 <Heading as="h1" size="display" className="ploy-text-balance">
                   {AGORA_HEADLINE}
                 </Heading>
@@ -109,7 +109,7 @@ export function AgoraFaithPage({ variant = "platform" }: { variant?: AgoraFaithV
         <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
           <div className="mx-auto max-w-[var(--ploy-canvas-main)] space-y-10">
             <Reveal className="max-w-3xl space-y-4">
-              <p className="ploy-kicker">What AGORA is</p>
+              <p className="ploy-eyebrow">What AGORA is</p>
               <Heading as="h2" size="section">
                 Formation that builds beyond the individual
               </Heading>
@@ -126,7 +126,7 @@ export function AgoraFaithPage({ variant = "platform" }: { variant?: AgoraFaithV
         <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
           <div className="mx-auto max-w-[var(--ploy-canvas-main)]">
             <Reveal className="mb-14 max-w-2xl space-y-3">
-              <p className="ploy-kicker">How it works</p>
+              <p className="ploy-eyebrow">How it works</p>
               <Heading as="h2" size="section">
                 Three expressions
               </Heading>
@@ -169,14 +169,13 @@ export function AgoraFaithPage({ variant = "platform" }: { variant?: AgoraFaithV
         <section className="bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
           <Reveal className="mx-auto flex max-w-[var(--ploy-canvas-main)] flex-col gap-10 border border-[var(--ploy-border-primary)] p-10 md:flex-row md:items-start md:justify-between md:gap-14 md:p-14">
             <div className="max-w-xl space-y-3">
-              <p className="ploy-kicker">Reach AGORA</p>
+              <p className="ploy-eyebrow">Reach AGORA</p>
               <Heading as="h2" size="section">
                 Partner with the mission
               </Heading>
               <p className="text-[var(--ploy-text-secondary)]">
-                Programmes, stories, and partnership pathways are documented on the dedicated AGORA
-                site. Partnership and executive review requests go through our contact form; the
-                AGORA team reviews each submission.
+                Summit, fellowship, and capital are on theagoraproject.org. To partner or ask for
+                executive review, use our contact form. The AGORA team reviews each submission.
               </p>
             </div>
 

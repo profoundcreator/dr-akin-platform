@@ -29,7 +29,7 @@ export function EdenCentreFaithPage() {
         <div className="mx-auto grid max-w-[var(--ploy-canvas-wide)] lg:grid-cols-[1.05fr_0.95fr]">
           <div className="flex flex-col justify-center px-6 py-14 md:px-10 md:py-20 lg:px-14 lg:py-24 xl:px-20">
             <Reveal className="max-w-2xl space-y-6">
-              <p className="ploy-kicker">Faith · Eden Centre</p>
+              <p className="ploy-eyebrow">Faith · Eden Centre</p>
               <Heading as="h1" size="display" className="ploy-text-balance">
                 {EDEN_HEADLINE}
               </Heading>
@@ -114,15 +114,15 @@ export function EdenCentreFaithPage() {
       <section className="bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
         <Reveal className="mx-auto flex max-w-[var(--ploy-canvas-main)] flex-col gap-8 border border-[var(--ploy-border-primary)] p-10 md:flex-row md:items-center md:justify-between md:p-14">
           <div className="max-w-xl space-y-3">
-            <p className="ploy-kicker">Go deeper</p>
-            <Heading as="h2" size="section">Everything else lives on edencentreng.org</Heading>
+            <p className="ploy-eyebrow">Plan a visit</p>
+            <Heading as="h2" size="section">edencentreng.org</Heading>
             <p className="text-[var(--ploy-text-secondary)]">
-              Worship, ministries, events, and pastoral care are on the Eden site. Marketplace
-              leaders can explore{" "}
+              Services, ministries, events, and how to reach the team are on the main Eden site. For
+              marketplace leadership, see{" "}
               <a href={EDEN_AGORA_LINK} className={linkClassName}>
                 AGORA
-              </a>{" "}
-              next.
+              </a>
+              .
             </p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">
