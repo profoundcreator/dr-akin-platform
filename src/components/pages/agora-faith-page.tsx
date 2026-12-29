@@ -11,17 +11,16 @@ import {
   AGORA_EXTERNAL_SITE,
   AGORA_HEADLINE,
   AGORA_METRICS_DISCLAIMER,
-  AGORA_PARTNER_EMAIL,
   AGORA_PARTNER_PHONE_DISPLAY,
   AGORA_PARTNER_PHONE_TEL,
   AGORA_PARTNER_WHATSAPP_URL,
-  AGORA_STEWARD_EMAIL,
   AGORA_STEWARD_PORTRAIT,
   AGORA_TAGLINE,
   AGORA_YEAR_ONE_METRICS,
   AGORA_YEAR_ONE_THEME,
 } from "@/data/faith-agora";
 import { PUBLIC_NAME } from "@/data/person-identity";
+import { openAgoraPartnerMail, openAgoraStewardMail } from "@/lib/faith/agora-contact";
 
 export function AgoraFaithPage() {
   return (
@@ -54,13 +53,14 @@ export function AgoraFaithPage() {
                 <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE}>
                   Visit theagoraproject.org
                 </Button>
-                <a
-                  href={`mailto:${AGORA_PARTNER_EMAIL}`}
+                <button
+                  type="button"
+                  onClick={() => openAgoraPartnerMail()}
                   className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
                 >
                   Partner with AGORA
                   <ArrowUpRight className="size-4" aria-hidden />
-                </a>
+                </button>
               </div>
             </Reveal>
           </div>
@@ -161,8 +161,9 @@ export function AgoraFaithPage() {
               </Button>
               <Button
                 variant="secondary"
-                href={`mailto:${AGORA_PARTNER_EMAIL}`}
+                type="button"
                 className="sm:flex-1"
+                onClick={() => openAgoraPartnerMail()}
               >
                 Email the AGORA team
               </Button>
@@ -191,19 +192,19 @@ export function AgoraFaithPage() {
               </p>
             </div>
 
-            <div className="space-y-2 border-t border-[var(--ploy-border-primary)] pt-6">
-              <p className="text-sm font-medium text-[var(--ploy-text-primary)]">
-                Stewardship correspondence
-              </p>
+            <div className="space-y-3 border-t border-[var(--ploy-border-primary)] pt-6">
               <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
-                For founder-level partnership and stewardship conversations:{" "}
-                <a
-                  href={`mailto:${AGORA_STEWARD_EMAIL}`}
-                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
-                >
-                  {AGORA_STEWARD_EMAIL}
-                </a>
+                For founder-level partnership and stewardship conversations, open a direct note to
+                Dr. Akinpelu as AGORA steward.
               </p>
+              <Button
+                variant="secondary"
+                type="button"
+                className="w-full sm:w-auto"
+                onClick={() => openAgoraStewardMail()}
+              >
+                Stewardship correspondence
+              </Button>
             </div>
           </div>
         </Reveal>
