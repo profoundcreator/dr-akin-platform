@@ -1,6 +1,6 @@
 import { AU_TITLE } from "@/data/person-identity";
 
-export type EcosystemPillarId = "governance" | "enterprise" | "education";
+export type EcosystemPillarId = "faith" | "governance" | "enterprise" | "education";
 
 export interface EcosystemPlatform {
   id: string;
@@ -13,12 +13,35 @@ export interface EcosystemPlatform {
 
 export interface EcosystemPillar {
   id: EcosystemPillarId;
-  name: "Governance" | "Enterprise" | "Education";
+  name: "Faith" | "Governance" | "Enterprise" | "Education";
   summary: string;
   platforms: readonly EcosystemPlatform[];
 }
 
 export const ECOSYSTEM_PILLARS: readonly EcosystemPillar[] = [
+  {
+    id: "faith",
+    name: "Faith",
+    summary:
+      "Kingdom-centred marketplace leadership—stewarded by Dr. Akin Akinpelu through AGORA, powered by Eden Centre.",
+    platforms: [
+      {
+        id: "agora",
+        name: "AGORA",
+        href: "/faith/agora",
+        summary:
+          "The convergence of marketplace leaders—summit, fellowship, and capital for systems impact across Africa.",
+        externalWebsite: "https://theagoraproject.org/",
+      },
+      {
+        id: "eden-centre",
+        name: "Eden Centre",
+        href: "/faith/edencentre",
+        summary:
+          "The Cosmopolitan Eden Centre—a spiritual home discovering, developing, and deploying kingdom ambassadors.",
+      },
+    ],
+  },
   {
     id: "governance",
     name: "Governance",

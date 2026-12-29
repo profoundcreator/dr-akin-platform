@@ -67,7 +67,7 @@ export function WorkHubPage({ content }: WorkHubPageProps) {
               The ecosystem
             </p>
             <Heading as="h2" size="section" tone="inverse" className="ploy-text-balance">
-              Three pillars. Six platforms. One integrated agenda.
+              Four pillars. Eight platforms. One integrated agenda.
             </Heading>
           </Reveal>
 

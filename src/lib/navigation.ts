@@ -41,7 +41,7 @@ export const NAV_GROUPS: NavGroup[] = [
     label: "Meet Akin",
     href: "/meet-akin",
     links: [
-      { label: "Meet overview", href: "/meet-akin", description: "Governance · Enterprise · Education" },
+      { label: "Meet overview", href: "/meet-akin", description: "Faith · Governance · Enterprise · Education" },
       { label: "Profile", href: "/meet-akin/profile", description: "Biography & credentials" },
       { label: "Continental Mandate", href: "/meet-akin/au-ambassador", description: "Special Emissary, African Union" },
       { label: "Board Governance", href: "/meet-akin/edu-governance", description: "Boards & advisory" },
@@ -80,10 +80,10 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
   {
     title: "Pillars",
     links: [
+      { label: "Faith", href: "/faith/agora" },
       { label: "Governance", href: "/work#governance" },
       { label: "Enterprise", href: "/work#enterprise" },
       { label: "Education", href: "/work#education" },
-      { label: "", spacer: true },
     ],
   },
   {

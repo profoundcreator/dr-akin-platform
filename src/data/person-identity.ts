@@ -8,7 +8,7 @@ export const PERSON_IDENTITY = {
     "Diplomat",
     "Institution Builder",
   ],
-  pillars: ["Governance", "Enterprise", "Education"],
+  pillars: ["Faith", "Governance", "Enterprise", "Education"],
   /** Use when expanding the AALD acronym in public copy. */
   aaldExpandedName: "Akin Akinpelu Learning & Development",
   /** Full trading name in running prose (not the old “African Academy…” form). */

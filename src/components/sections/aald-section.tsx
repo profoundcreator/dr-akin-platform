@@ -20,7 +20,7 @@ export function AaldSection() {
         <Reveal className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr]">
           <p className="ploy-eyebrow">The ecosystem</p>
           <Heading as="h2" size="section" className="ploy-text-balance">
-            One leader. Three pillars. A continental vision.
+            One leader. Four pillars. A continental vision.
           </Heading>
         </Reveal>
 
