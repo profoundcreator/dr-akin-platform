@@ -12,6 +12,10 @@ import {
   AGORA_HEADLINE,
   AGORA_METRICS_DISCLAIMER,
   AGORA_PARTNER_EMAIL,
+  AGORA_PARTNER_PHONE_DISPLAY,
+  AGORA_PARTNER_PHONE_TEL,
+  AGORA_PARTNER_WHATSAPP_URL,
+  AGORA_STEWARD_EMAIL,
   AGORA_STEWARD_PORTRAIT,
   AGORA_TAGLINE,
   AGORA_YEAR_ONE_METRICS,
@@ -137,23 +141,70 @@ export function AgoraFaithPage() {
       </section>
 
       <section className="bg-[var(--ploy-background-primary)] px-6 py-20 md:px-10 md:py-28 lg:px-14 xl:px-20">
-        <Reveal className="mx-auto flex max-w-[var(--ploy-canvas-main)] flex-col gap-8 border border-[var(--ploy-border-primary)] p-10 md:flex-row md:items-center md:justify-between md:p-14">
+        <Reveal className="mx-auto flex max-w-[var(--ploy-canvas-main)] flex-col gap-10 border border-[var(--ploy-border-primary)] p-10 md:flex-row md:items-start md:justify-between md:gap-14 md:p-14">
           <div className="max-w-xl space-y-3">
+            <p className="ploy-kicker">Reach AGORA</p>
             <Heading as="h2" size="section">
-              Go deeper on theagoraproject.org
+              Partner with the mission
             </Heading>
             <p className="text-[var(--ploy-text-secondary)]">
               Programmes, stories, and partnership pathways are documented on the dedicated AGORA
-              site. This page orients you to the movement under Dr. Akinpelu&apos;s leadership.
+              site. Start with the team for partnership enquiries; use stewardship correspondence
+              when a founder-level conversation is appropriate.
             </p>
           </div>
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE}>
-              Visit AGORA
-            </Button>
-            <Button variant="secondary" href={`mailto:${AGORA_PARTNER_EMAIL}`}>
-              Partner with AGORA
-            </Button>
+
+          <div className="flex w-full max-w-md flex-col gap-6 md:shrink-0">
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <Button variant="primary" showArrow href={AGORA_EXTERNAL_SITE} className="sm:flex-1">
+                Visit theagoraproject.org
+              </Button>
+              <Button
+                variant="secondary"
+                href={`mailto:${AGORA_PARTNER_EMAIL}`}
+                className="sm:flex-1"
+              >
+                Email the AGORA team
+              </Button>
+            </div>
+
+            <div className="space-y-1 border-t border-[var(--ploy-border-primary)] pt-6">
+              <p className="text-xs font-semibold uppercase tracking-wide text-[var(--ploy-text-secondary)]">
+                Partnership desk
+              </p>
+              <p className="text-sm text-[var(--ploy-text-secondary)]">
+                <a
+                  href={`tel:${AGORA_PARTNER_PHONE_TEL}`}
+                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
+                >
+                  {AGORA_PARTNER_PHONE_DISPLAY}
+                </a>
+                <span className="text-[var(--ploy-text-tertiary)]"> · </span>
+                <a
+                  href={AGORA_PARTNER_WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
+                >
+                  WhatsApp
+                </a>
+              </p>
+            </div>
+
+            <div className="space-y-2 border-t border-[var(--ploy-border-primary)] pt-6">
+              <p className="text-sm font-medium text-[var(--ploy-text-primary)]">
+                Stewardship correspondence
+              </p>
+              <p className="text-sm leading-relaxed text-[var(--ploy-text-secondary)]">
+                For founder-level partnership and stewardship conversations:{" "}
+                <a
+                  href={`mailto:${AGORA_STEWARD_EMAIL}`}
+                  className="font-medium text-[var(--ploy-text-primary)] underline decoration-[var(--ploy-border-primary)] underline-offset-4 transition-colors hover:decoration-[var(--ploy-accent-primary)]"
+                >
+                  {AGORA_STEWARD_EMAIL}
+                </a>
+              </p>
+            </div>
           </div>
         </Reveal>
       </section>
