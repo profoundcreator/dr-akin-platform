@@ -1,11 +1,25 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import { EdenCentreFaithPage } from "@/components/pages/eden-centre-faith-page";
+import {
+  EDEN_HEADLINE,
+  EDEN_LEADER_PORTRAIT,
+  EDEN_TAGLINE,
+} from "@/data/faith-eden-centre";
+import { PUBLIC_NAME } from "@/data/person-identity";
+
+const title = `${EDEN_HEADLINE} · Faith`;
+const description = `${EDEN_TAGLINE} ${PUBLIC_NAME} leads Eden Centre, the spiritual home powering AGORA across Africa.`;
+const site = Astro.site ?? Astro.url.origin;
+const ogImage = new URL(EDEN_LEADER_PORTRAIT, site).href;
 ---
 
 <Layout
-  title="Eden Centre · Faith"
-  description="The Cosmopolitan Eden Centre: spiritual home powering AGORA and Dr. Akin Akinpelu's marketplace ministry."
+  title={title}
+  description={description}
+  ogImage={ogImage}
+  ogImageAlt={`${PUBLIC_NAME}, leader of Eden Centre`}
+  preloadImage={EDEN_LEADER_PORTRAIT}
 >
   <EdenCentreFaithPage client:load />
 </Layout>

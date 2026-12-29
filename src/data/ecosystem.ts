@@ -39,6 +39,7 @@ export const ECOSYSTEM_PILLARS: readonly EcosystemPillar[] = [
         href: "/faith/edencentre",
         summary:
           "The Cosmopolitan Eden Centre: a spiritual home discovering, developing, and deploying kingdom ambassadors.",
+        externalWebsite: "https://edencentreng.org/",
       },
     ],
   },
