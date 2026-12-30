@@ -10,6 +10,7 @@ import type { PageContent } from "@/data/site-content";
 import { ECOSYSTEM_PILLARS } from "@/data/ecosystem";
 import { AGORA_STEWARD_PORTRAIT, AGORA_TAGLINE } from "@/data/faith-agora";
 import { EDEN_LEADER_PORTRAIT, EDEN_MISSION_THEME } from "@/data/faith-eden-centre";
+import { FAITH_HUB_HERO, FAITH_HUB_HERO_OBJECT_CLASS } from "@/data/faith-hub";
 import { PUBLIC_NAME } from "@/data/person-identity";
 
 const FAITH_PLATFORMS = ECOSYSTEM_PILLARS.find((pillar) => pillar.id === "faith")?.platforms ?? [];
@@ -24,8 +25,6 @@ interface FaithHubPageProps {
 }
 
 export function FaithHubPage({ content }: FaithHubPageProps) {
-  const heroPortrait = AGORA_STEWARD_PORTRAIT;
-
   return (
     <PageShell>
       <section className="border-b border-[var(--ploy-border-primary)] bg-[var(--ploy-background-primary)]">
@@ -64,12 +63,12 @@ export function FaithHubPage({ content }: FaithHubPageProps) {
             className="relative min-h-[28rem] overflow-x-hidden border-t border-[var(--ploy-border-primary)] bg-[var(--ploy-background-secondary)] lg:min-h-[32rem] lg:border-l lg:border-t-0"
           >
             <OptimizedImage
-              src={heroPortrait}
+              src={FAITH_HUB_HERO}
               alt={PUBLIC_NAME}
               priority
               width={960}
               height={1200}
-              className="absolute inset-0 size-full object-cover object-[center_22%]"
+              className={`absolute inset-0 size-full object-cover ${FAITH_HUB_HERO_OBJECT_CLASS}`}
             />
             <div
               className="absolute right-0 top-0 h-24 w-3 bg-[var(--ploy-accent-primary)]"

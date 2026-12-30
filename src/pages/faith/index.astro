@@ -2,7 +2,7 @@
 import Layout from "@/layouts/Layout.astro";
 import { FaithHubPage } from "@/components/pages/faith-hub-page";
 import { SITE_PAGES } from "@/data/site-content";
-import { AGORA_STEWARD_PORTRAIT } from "@/data/faith-agora";
+import { FAITH_HUB_HERO } from "@/data/faith-hub";
 import { SITE_IMAGES } from "@/lib/media/site-images";
 
 const content = SITE_PAGES.faith;
@@ -12,7 +12,7 @@ const content = SITE_PAGES.faith;
   title={content.title}
   description={content.description}
   ogImage={SITE_IMAGES.socialOg}
-  preloadImage={AGORA_STEWARD_PORTRAIT}
+  preloadImage={FAITH_HUB_HERO}
 >
   <FaithHubPage client:load content={content} />
 </Layout>
