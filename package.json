@@ -23,6 +23,7 @@
     "reset:admin-access": "node scripts/reset-admin-access.mjs",
     "import:portraits": "node scripts/import-portraits.mjs",
     "import:social-images": "node scripts/import-social-images.mjs",
+    "import:faith-og": "node scripts/import-social-images.mjs --faith-og",
     "import:brand": "node scripts/import-brand-logo.mjs",
     "import:favicon": "node scripts/import-favicon.mjs"
   },

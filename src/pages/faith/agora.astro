@@ -3,22 +3,24 @@ import Layout from "@/layouts/Layout.astro";
 import { AgoraFaithPage } from "@/components/pages/agora-faith-page";
 import {
   AGORA_HEADLINE,
+  AGORA_SOCIAL_OG,
   AGORA_STEWARD_PORTRAIT,
   AGORA_TAGLINE,
 } from "@/data/faith-agora";
 import { PUBLIC_NAME } from "@/data/person-identity";
+import { SOCIAL_OG_IMAGE } from "@/lib/media/site-images";
 
 const title = `${AGORA_HEADLINE} · Faith`;
 const description = `${PUBLIC_NAME} stewards AGORA: ${AGORA_TAGLINE} Kingdom-centred marketplace leadership across Africa.`;
-const site = Astro.site ?? Astro.url.origin;
-const ogImage = new URL(AGORA_STEWARD_PORTRAIT, site).href;
 ---
 
 <Layout
   title={title}
   description={description}
-  ogImage={ogImage}
+  ogImage={AGORA_SOCIAL_OG}
   ogImageAlt={`${PUBLIC_NAME}, founder and steward of AGORA`}
+  ogImageWidth={SOCIAL_OG_IMAGE.width}
+  ogImageHeight={SOCIAL_OG_IMAGE.height}
   preloadImage={AGORA_STEWARD_PORTRAIT}
 >
   <AgoraFaithPage client:load variant="platform" />

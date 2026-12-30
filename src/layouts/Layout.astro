@@ -20,6 +20,8 @@ interface Props {
   description?: string;
   ogImage?: string;
   ogImageAlt?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
   ogType?: "website" | "article" | "book" | "profile";
   canonicalPath?: string;
   preloadImage?: string;
@@ -32,6 +34,8 @@ const {
   description = "Leadership scholar, governance strategist, diplomat, and institution builder working across Faith, Governance, Enterprise, and Education.",
   ogImage = BRAND_ASSETS.defaultSocialImage,
   ogImageAlt = PERSON_IDENTITY.publicName,
+  ogImageWidth,
+  ogImageHeight,
   ogType = "website",
   canonicalPath,
   preloadImage,
@@ -78,6 +82,8 @@ const appleWebAppTitle = isAdminRoute ? "Back Office" : "Dr. Akin";
     <meta property="og:description" content={description} />
     <meta property="og:image" content={resolvedOgImage} />
     <meta property="og:image:alt" content={ogImageAlt} />
+    {ogImageWidth != null && <meta property="og:image:width" content={String(ogImageWidth)} />}
+    {ogImageHeight != null && <meta property="og:image:height" content={String(ogImageHeight)} />}
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={SITE_CONTACT.organizationName} />
     <meta property="og:type" content={ogType} />

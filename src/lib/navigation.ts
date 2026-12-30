@@ -28,7 +28,6 @@ export const NAV_GROUPS: NavGroup[] = [
     href: "/work",
     links: [
       { label: "Work overview", href: "/work" },
-      { label: "Faith overview", href: "/faith", group: "Faith" },
       ...ECOSYSTEM_PILLARS.flatMap((pillar) =>
         pillar.platforms.map((platform) => ({
           label: platform.id === "african-union" ? "African Union" : platform.name,

@@ -4,21 +4,23 @@ import { EdenCentreFaithPage } from "@/components/pages/eden-centre-faith-page";
 import {
   EDEN_HEADLINE,
   EDEN_LEADER_PORTRAIT,
+  EDEN_SOCIAL_OG,
   EDEN_TAGLINE,
 } from "@/data/faith-eden-centre";
 import { PUBLIC_NAME } from "@/data/person-identity";
+import { SOCIAL_OG_IMAGE } from "@/lib/media/site-images";
 
 const title = `${EDEN_HEADLINE} · Faith`;
 const description = `${EDEN_TAGLINE} ${PUBLIC_NAME} leads Eden Centre, the spiritual home powering AGORA across Africa.`;
-const site = Astro.site ?? Astro.url.origin;
-const ogImage = new URL(EDEN_LEADER_PORTRAIT, site).href;
 ---
 
 <Layout
   title={title}
   description={description}
-  ogImage={ogImage}
+  ogImage={EDEN_SOCIAL_OG}
   ogImageAlt={`${PUBLIC_NAME}, leader of Eden Centre`}
+  ogImageWidth={SOCIAL_OG_IMAGE.width}
+  ogImageHeight={SOCIAL_OG_IMAGE.height}
   preloadImage={EDEN_LEADER_PORTRAIT}
 >
   <EdenCentreFaithPage client:load />

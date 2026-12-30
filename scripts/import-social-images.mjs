@@ -23,6 +23,20 @@ const INCOMING_DIR = path.join(ROOT, "assets/social-images-incoming");
 const OUTPUT_DIR = path.join(ROOT, "public/images/marketing");
 const FORMAL_PORTRAIT = path.join(OUTPUT_DIR, "dr-akin-portrait-formal.webp");
 
+/** Portrait heroes on /faith/* — link previews must be 1200×630 (not the tall JPEG). */
+const FAITH_OG_TARGETS = [
+  {
+    source: path.join(OUTPUT_DIR, "faith/dr-akin-agora-steward.jpg"),
+    output: "faith/dr-akin-agora-og.jpg",
+    position: "north",
+  },
+  {
+    source: path.join(OUTPUT_DIR, "faith/dr-akin-eden-leader.jpg"),
+    output: "faith/dr-akin-eden-og.jpg",
+    position: "north",
+  },
+];
+
 const SOURCE_EXTENSIONS = [".jpg", ".jpeg", ".png", ".webp"];
 
 /** @typedef {{ basename: string; output: string; width: number; height: number; position: import("sharp").Position; format: "jpeg" | "webp" }} Target */
@@ -96,11 +110,43 @@ async function convertOne(source, target) {
   console.log(`✓ ${path.basename(source)} → public/images/marketing/${target.output}`);
 }
 
+async function generateFaithOgCards() {
+  let converted = 0;
+  for (const item of FAITH_OG_TARGETS) {
+    try {
+      await access(item.source);
+    } catch {
+      console.warn(`Skip faith OG: missing ${path.relative(ROOT, item.source)}`);
+      continue;
+    }
+    await convertOne(item.source, {
+      output: item.output,
+      width: 1200,
+      height: 630,
+      position: item.position,
+      format: "jpeg",
+    });
+    converted += 1;
+  }
+  return converted;
+}
+
 async function main() {
   const bootstrapAll = process.argv.includes("--bootstrap");
   const bootstrapOg = process.argv.includes("--bootstrap-og");
+  const faithOgOnly = process.argv.includes("--faith-og");
   await mkdir(INCOMING_DIR, { recursive: true });
   await mkdir(OUTPUT_DIR, { recursive: true });
+
+  if (faithOgOnly) {
+    const n = await generateFaithOgCards();
+    if (n === 0) {
+      console.error("No faith OG images generated. Add steward JPGs under public/images/marketing/faith/.");
+      process.exit(1);
+    }
+    console.log(`\nDone — ${n} faith link-preview image(s) ready for deploy.`);
+    return;
+  }
 
   if (bootstrapAll || bootstrapOg) {
     try {
@@ -149,6 +195,11 @@ async function main() {
   if (converted === 0) {
     console.error("No social images converted. Check filenames in assets/social-images-incoming/.");
     process.exit(1);
+  }
+
+  const faithOg = await generateFaithOgCards();
+  if (faithOg > 0) {
+    console.log(`Also updated ${faithOg} faith link-preview crop(s).`);
   }
 
   console.log(`\nDone — ${converted} social image(s) ready for deploy.`);

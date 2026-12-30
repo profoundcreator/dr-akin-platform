@@ -13,6 +13,9 @@ export const AGORA_PARTNER_WHATSAPP_URL = "https://wa.me/2349075987697";
 
 export const AGORA_STEWARD_PORTRAIT = "/images/marketing/faith/dr-akin-agora-steward.jpg";
 
+/** 1200×630 WhatsApp / social link preview (cropped from steward portrait). */
+export const AGORA_SOCIAL_OG = "/images/marketing/faith/dr-akin-agora-og.jpg";
+
 export const AGORA_TAGLINE = "Building leaders. Strengthening institutions. Shaping systems.";
 
 export const AGORA_HEADLINE = "The Convergence of Marketplace Leaders";

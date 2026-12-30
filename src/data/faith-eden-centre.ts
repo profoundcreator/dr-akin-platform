@@ -5,6 +5,9 @@ export const EDEN_GET_IN_TOUCH_URL = "https://edencentreng.org/get-in-touch/";
 
 export const EDEN_LEADER_PORTRAIT = "/images/marketing/faith/dr-akin-eden-leader.jpg";
 
+/** 1200×630 WhatsApp / social link preview (cropped from leader portrait). */
+export const EDEN_SOCIAL_OG = "/images/marketing/faith/dr-akin-eden-og.jpg";
+
 export const EDEN_HEADLINE = "The Cosmopolitan Eden Centre";
 export const EDEN_TAGLINE = "Taking over territories.";
 
