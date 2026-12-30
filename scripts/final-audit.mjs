@@ -167,7 +167,7 @@ function checkDist() {
   }
 
   const workIndex = readFileSync(join(ROOT, "dist/work/index.html"), "utf8");
-  if (!/Three strategic pillars|three pillars/i.test(workIndex)) {
+  if (!/Four strategic pillars|four pillars/i.test(workIndex)) {
     failures.push({ id: "work-copy", file: "dist/work/index.html", match: "pillar framing not found" });
   }
   if (/tc-resource|TC Resource/i.test(workIndex)) {

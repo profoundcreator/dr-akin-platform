@@ -25,18 +25,21 @@ export const SITE_PAGES: Record<string, PageContent> = {
   work: {
     slug: "work",
     title: `Work | ${PUBLIC_NAME}`,
-    kicker: "Governance · Enterprise · Education",
-    headline: "Three strategic pillars. Six platforms.",
+    kicker: "Faith · Governance · Enterprise · Education",
+    headline: "Four strategic pillars. Eight platforms.",
     headlineSecondary: "One commitment to Africa’s progress.",
     description:
-      "Akin Akinpelu’s work connects public leadership, enterprise development and education. Each platform addresses a distinct part of the same challenge: building capable institutions, productive people and partnerships that can sustain Africa’s growth.",
+      "Akin Akinpelu’s work connects faith-aligned leadership, public governance, enterprise development and education. Each platform addresses a distinct part of the same challenge: building capable institutions, productive people and partnerships that can sustain Africa’s growth.",
     sections: [
       {
         title: "One connected ecosystem",
-        body: "Across governance, enterprise and education, six platforms strengthen institutions, expand opportunity and turn Africa’s ambitions into durable systems.",
+        body: "Across faith, governance, enterprise and education, eight platforms strengthen institutions, expand opportunity and turn Africa’s ambitions into durable systems.",
       },
     ],
     relatedLinks: [
+      { label: "Faith overview", href: "/faith" },
+      { label: "AGORA", href: "/faith/agora" },
+      { label: "Eden Centre", href: "/faith/edencentre" },
       { label: AU_TITLE, href: "/meet-akin/au-ambassador" },
       { label: "Future Africa", href: "/work/future-africa" },
       { label: "AALD", href: "/work/aald" },
