@@ -1,0 +1,18 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import { FaithHubPage } from "@/components/pages/faith-hub-page";
+import { SITE_PAGES } from "@/data/site-content";
+import { AGORA_STEWARD_PORTRAIT } from "@/data/faith-agora";
+import { SITE_IMAGES } from "@/lib/media/site-images";
+
+const content = SITE_PAGES.faith;
+---
+
+<Layout
+  title={content.title}
+  description={content.description}
+  ogImage={SITE_IMAGES.socialOg}
+  preloadImage={AGORA_STEWARD_PORTRAIT}
+>
+  <FaithHubPage client:load content={content} />
+</Layout>

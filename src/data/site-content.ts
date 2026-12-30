@@ -236,6 +236,28 @@ export const SITE_PAGES: Record<string, PageContent> = {
     secondaryCta: { label: "Discuss a partnership", href: contactPathForPlatform("auctus-africa") },
     relatedLinks: [{ label: "Explore the education pillar", href: "/work#education" }],
   },
+  faith: {
+    slug: "faith",
+    title: `Faith | ${PUBLIC_NAME}`,
+    kicker: "Faith · Marketplace · Kingdom",
+    headline: "Kingdom-centred leadership",
+    headlineSecondary: "in the marketplace and the mission field.",
+    description:
+      "Dr. Akin Akinpelu stewards faith-aligned work through two connected expressions: AGORA convenes marketplace leaders for fellowship and systems impact, while Eden Centre forms ambassadors for personal and societal transformation.",
+    sections: [
+      {
+        title: "Stewardship and formation",
+        body: "AGORA extends influence into institutions and communities across Africa. Eden Centre nurtures the spiritual home and discipleship that sustain that witness. Each platform has its own story; together they align calling with culture-shaping leadership.",
+      },
+    ],
+    relatedLinks: [
+      { label: "AGORA", href: "/faith/agora" },
+      { label: "Eden Centre", href: "/faith/edencentre" },
+      { label: "The wider ecosystem", href: "/work#faith" },
+    ],
+    cta: { label: "Connect on AGORA", href: "/faith/agora" },
+    secondaryCta: { label: "Explore Eden Centre", href: "/faith/edencentre" },
+  },
   "meet-akin": {
     slug: "meet-akin",
     title: `Meet ${PUBLIC_NAME}`,
